@@ -1,1351 +1,2574 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Komala Supriya – AI & Data Science Graduate, Frontend Developer, Java Developer." />
-  <meta name="keywords" content="Komala Supriya, AI, Data Science, Java Developer, Frontend, Portfolio, Spring Boot, IoT" />
-  <meta name="author" content="Komala Supriya" />
-  <title>Komala Supriya | AI Engineer Portfolio</title>
-
-  <!-- OG Tags -->
-  <meta property="og:title" content="Komala Supriya | AI & Data Science Portfolio" />
-  <meta property="og:description" content="Results-driven AI & Data Science Graduate and Java Full Stack Developer." />
-  <meta property="og:type" content="website" />
-
-  <!-- Favicon: Glass KS -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%237C5CFF'/><stop offset='100%25' stop-color='%2300D4FF'/></linearGradient></defs><circle cx='50' cy='50' r='46' fill='rgba(11,16,32,0.85)' stroke='url(%23g)' stroke-width='3.5'/><circle cx='50' cy='50' r='38' fill='none' stroke='rgba(0,212,255,0.15)' stroke-width='1'/><text x='50' y='64' font-family='Georgia,serif' font-size='34' font-weight='bold' fill='url(%23g)' text-anchor='middle' letter-spacing='2'>KS</text></svg>" type="image/svg+xml" />
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rushi Travels | Sacred Devotional Travel & Pilgrimage Agency</title>
+  <meta name="description" content="Experience peaceful, comfortable, and divine pilgrimages with Rushi Travels. VIP Darshan, satvik meals, comfortable vehicles, and customized packages to India's sacred shrines.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
   <style>
-    /* =============================================
-       ROOT — AURORA GLASS AI DESIGN SYSTEM
-    ============================================= */
+    /* --------------------------------------------------
+       DESIGN SYSTEM & CSS VARIABLES
+       -------------------------------------------------- */
     :root {
-      --bg:        #080d1a;
-      --bg2:       #0d1428;
-      --primary:   #7C5CFF;
-      --secondary: #00D4FF;
-      --accent:    #7FFFD4;
-      --pink:      #FF6B9D;
-      --text:      #F0F4FF;
-      --text-dim:  #8899BB;
-      --glass-bg:  rgba(10,18,40,0.55);
-      --glass-bd:  rgba(255,255,255,0.08);
-      --card-bg:   rgba(8,15,35,0.7);
-      --glow-p:    rgba(124,92,255,0.4);
-      --glow-s:    rgba(0,212,255,0.35);
-      --glow-a:    rgba(127,255,212,0.3);
-      --cyan:      #00D4FF;
-      --cyan-dim:  rgba(0,212,255,0.15);
+      --gold-primary: #FFD700;
+      --gold-dark: #D4AF37;
+      --gold-light: #FFE57F;
+      --saffron-primary: #FF7043;
+      --saffron-dark: #E64A19;
+      --saffron-light: #FFAB91;
+      --crimson-red: #880E4F;
+      
+      /* Dark Mystic Theme Colors */
+      --bg-dark: #09080d;
+      --bg-darker: #050406;
+      --bg-card: rgba(26, 20, 28, 0.65);
+      --bg-glass: rgba(18, 12, 20, 0.45);
+      --border-glass: rgba(255, 215, 0, 0.15);
+      --border-glass-hover: rgba(255, 215, 0, 0.35);
+      
+      --text-light: #F5F5F7;
+      --text-muted: #B0A8B9;
+      --font-heading: 'Cinzel', serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      
+      --shadow-gold: 0 8px 32px 0 rgba(212, 175, 55, 0.15);
+      --shadow-gold-heavy: 0 12px 40px 0 rgba(212, 175, 55, 0.3);
+      --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
+    /* --------------------------------------------------
+       BASE STYLE RESETS
+       -------------------------------------------------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
     body {
-      font-family:'Inter', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      font-family: var(--font-body);
       overflow-x: hidden;
-      cursor: none;
+      line-height: 1.6;
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(136, 14, 79, 0.15) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(230, 74, 25, 0.12) 0%, transparent 45%);
+      background-attachment: fixed;
     }
 
-    /* =============================================
-       CUSTOM CURSOR
-    ============================================= */
-    #cursor {
-      position:fixed; width:10px; height:10px; border-radius:50%;
-      background: var(--cyan); pointer-events:none; z-index:9999;
-      transform:translate(-50%,-50%);
-      transition: transform 0.05s, width 0.2s, height 0.2s;
-      mix-blend-mode: screen; box-shadow:0 0 10px var(--cyan);
-    }
-    #cursor-ring {
-      position:fixed; width:36px; height:36px; border-radius:50%;
-      border:1.5px solid rgba(0,212,255,0.45); pointer-events:none; z-index:9998;
-      transform:translate(-50%,-50%);
-      transition: left 0.12s ease, top 0.12s ease, width 0.25s, height 0.25s;
-    }
-    #mouse-glow {
-      position:fixed; pointer-events:none; z-index:0;
-      width:500px; height:500px; border-radius:50%;
-      background:radial-gradient(circle, rgba(0,212,255,0.06) 0%, rgba(124,92,255,0.04) 40%, transparent 70%);
-      transform:translate(-50%,-50%);
-      transition: left 0.08s, top 0.08s;
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-heading);
+      letter-spacing: 1px;
+      font-weight: 700;
     }
 
-    /* =============================================
-       AURORA CANVAS BACKGROUND
-    ============================================= */
-    #aurora-canvas {
-      position:fixed; inset:0; z-index:0; pointer-events:none;
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition-smooth);
     }
 
-    /* =============================================
-       NAVIGATION
-    ============================================= */
-    nav {
-      position:fixed; top:0; left:0; right:0; z-index:500;
-      padding:0; transition:background 0.4s, box-shadow 0.4s;
-    }
-    nav.scrolled {
-      background:rgba(8,13,26,0.88);
-      backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px);
-      box-shadow:0 1px 0 rgba(0,212,255,0.1), 0 4px 30px rgba(0,0,0,0.4);
-    }
-    .nav-inner {
-      max-width:1280px; margin:0 auto; padding:16px 40px;
-      display:flex; align-items:center; justify-content:space-between;
-    }
-    .nav-logo { display:flex; align-items:center; gap:12px; text-decoration:none; }
-    .nav-logo-img {
-      width:40px; height:40px; border-radius:50%; object-fit:cover;
-      border:2px solid transparent;
-      background: linear-gradient(var(--bg),var(--bg)) padding-box,
-                  linear-gradient(135deg,var(--primary),var(--cyan)) border-box;
-      transition:all 0.4s; filter:brightness(1.05);
-    }
-    .nav-logo-img:hover {
-      transform:scale(1.1) rotate(4deg);
-      box-shadow:0 0 16px var(--glow-s);
-    }
-    .nav-logo-text {
-      font-size:1rem; font-weight:800; letter-spacing:0.5px;
-      background:linear-gradient(90deg, var(--cyan), var(--primary));
-      -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
-    }
-    .nav-links { display:flex; gap:4px; list-style:none; }
-    .nav-links a {
-      color:var(--text-dim); text-decoration:none; font-size:0.85rem;
-      font-weight:500; padding:8px 14px; border-radius:8px;
-      transition:all 0.3s; letter-spacing:0.2px;
-    }
-    .nav-links a:hover {
-      color:var(--cyan); background:rgba(0,212,255,0.06);
-    }
-    .nav-toggle {
-      display:none; background:none; border:none;
-      color:var(--text); font-size:1.3rem; cursor:none;
+    input, select, textarea, button {
+      font-family: var(--font-body);
     }
 
-    /* =============================================
-       PAGE WRAPPER
-    ============================================= */
-    .page { position:relative; z-index:1; }
-    .container { max-width:1280px; margin:0 auto; padding:0 40px; }
-
-    /* =============================================
-       SECTION COMMONS
-    ============================================= */
-    section { padding:110px 0 60px; }
-
-    .section-label {
-      display:inline-flex; align-items:center; gap:10px;
-      font-family:'Fira Code',monospace; font-size:0.7rem;
-      color:var(--cyan); text-transform:uppercase; letter-spacing:3px; margin-bottom:12px;
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
     }
-    .section-label::before {
-      content:''; display:block; width:28px; height:1px;
-      background:linear-gradient(90deg,var(--primary),var(--cyan));
+    ::-webkit-scrollbar-track {
+      background: var(--bg-darker);
     }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(var(--saffron-primary), var(--gold-dark));
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--gold-primary);
+    }
+
+    /* Common Components & Utilities */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-padding {
+      padding: 100px 0;
+    }
+
+    .section-title-wrap {
+      text-align: center;
+      margin-bottom: 60px;
+      position: relative;
+    }
+
     .section-title {
-      font-size:clamp(1.8rem,3.5vw,2.5rem); font-weight:800;
-      letter-spacing:-0.5px; margin-bottom:14px;
-    }
-    .section-title .grad {
-      background:linear-gradient(90deg, var(--text) 0%, var(--cyan) 60%, var(--primary) 100%);
-      -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
-    }
-    .section-desc {
-      font-size:1rem; color:var(--text-dim); line-height:1.85;
-      max-width:560px; margin-bottom:55px;
-    }
-
-    /* Glass Card Base */
-    .glass-card {
-      background:var(--glass-bg);
-      backdrop-filter:blur(20px); -webkit-backdrop-filter:blur(20px);
-      border:1px solid var(--glass-bd);
-      border-radius:22px;
-      box-shadow:0 8px 40px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.06);
-      position:relative; overflow:hidden;
-      transition:transform 0.4s cubic-bezier(0.16,1,0.3,1), box-shadow 0.4s, border-color 0.4s;
-    }
-    .glass-card::before {
-      content:''; position:absolute; top:0; left:0; right:0; height:1px;
-      background:linear-gradient(90deg,transparent,rgba(0,212,255,0.2),rgba(124,92,255,0.2),transparent);
-    }
-    .glass-card:hover {
-      transform:translateY(-5px);
-      box-shadow:0 20px 60px rgba(0,0,0,0.5), 0 0 30px rgba(0,212,255,0.08);
-      border-color:rgba(0,212,255,0.18);
+      font-size: 2.5rem;
+      color: var(--text-light);
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      background: linear-gradient(135deg, #FFF, var(--gold-primary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      position: relative;
+      display: inline-block;
     }
 
-    /* Reveal animation */
-    .reveal {
-      opacity:0; transform:translateY(40px);
-      transition:opacity 0.85s cubic-bezier(0.16,1,0.3,1), transform 0.85s cubic-bezier(0.16,1,0.3,1);
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold-primary), transparent);
+      margin: 12px auto 0 auto;
     }
-    .reveal.up    { transform:translateY(40px); }
-    .reveal.left  { transform:translateX(-50px); }
-    .reveal.right { transform:translateX(50px); }
-    .reveal.visible { opacity:1 !important; transform:translate(0) !important; }
-    .delay-1{transition-delay:0.08s;} .delay-2{transition-delay:0.16s;}
-    .delay-3{transition-delay:0.24s;} .delay-4{transition-delay:0.34s;}
-    .delay-5{transition-delay:0.44s;}
 
-    /* =============================================
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto;
+      font-weight: 300;
+    }
+
+    .gold-glow-btn {
+      background: linear-gradient(135deg, var(--saffron-primary) 0%, var(--gold-dark) 100%);
+      color: #fff;
+      font-weight: 600;
+      padding: 14px 28px;
+      border-radius: 30px;
+      border: 1px solid rgba(255, 215, 0, 0.4);
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(230, 74, 25, 0.25);
+      transition: var(--transition-smooth);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-size: 0.85rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .gold-glow-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(255, 215, 0, 0.4);
+      background: linear-gradient(135deg, var(--gold-dark) 0%, var(--saffron-primary) 100%);
+    }
+
+    /* --------------------------------------------------
+       DYNAMIC CANVASES (SMOKE & SPARKS)
+       -------------------------------------------------- */
+    #atmosphere-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    /* --------------------------------------------------
+       HEADER & NAVIGATION
+       -------------------------------------------------- */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 100;
+      transition: var(--transition-smooth);
+      padding: 20px 0;
+    }
+
+    header.scrolled {
+      background: var(--bg-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border-glass);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .nav-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Stylized Logo */
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .brand-name {
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: #fff;
+      letter-spacing: 2px;
+      background: linear-gradient(135deg, #ffffff 0%, var(--gold-primary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .brand-sub {
+      font-size: 0.65rem;
+      letter-spacing: 4px;
+      color: var(--saffron-light);
+      font-weight: 600;
+    }
+
+    /* Nav Links */
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-link a {
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      position: relative;
+      padding: 8px 0;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-link a:hover,
+    .nav-link.active a {
+      color: var(--gold-primary);
+    }
+
+    .nav-link a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--saffron-primary), var(--gold-primary));
+      transition: var(--transition-smooth);
+    }
+
+    .nav-link a:hover::after,
+    .nav-link.active a::after {
+      width: 100%;
+    }
+
+    /* Mobile menu button */
+    .mobile-menu-btn {
+      display: none;
+      color: #fff;
+      font-size: 1.5rem;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    /* --------------------------------------------------
        HERO SECTION
-    ============================================= */
-    #home {
-      min-height:100vh; display:flex; align-items:center;
-      padding-top:90px; position:relative; overflow:hidden;
+       -------------------------------------------------- */
+    #hero {
+      position: relative;
+      height: 95vh;
+      min-height: 650px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
     }
 
-    /* Subtle radial glow behind hero */
-    #home::before {
-      content:''; position:absolute; inset:0; pointer-events:none;
-      background:
-        radial-gradient(ellipse 60% 50% at 70% 50%, rgba(0,212,255,0.06) 0%, transparent 70%),
-        radial-gradient(ellipse 40% 60% at 20% 40%, rgba(124,92,255,0.07) 0%, transparent 60%);
+    /* Slideshow Container */
+    .hero-slideshow {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
     }
 
-    .hero-grid {
-      display:grid; grid-template-columns:1fr 1fr;
-      gap:70px; align-items:center; width:100%; position:relative; z-index:2;
+    .hero-slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 1.5s ease-in-out;
+      transform: scale(1.05);
+      animation: zoomSlow 24s infinite alternate;
     }
 
-    /* ---- HERO TEXT ---- */
+    .hero-slide.active {
+      opacity: 0.35; /* Faded slightly to let text pop */
+    }
+
+    @keyframes zoomSlow {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.08); }
+    }
+
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, rgba(5,4,6,0.6) 0%, rgba(9,8,13,0.95) 100%);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      max-width: 900px;
+      padding: 120px 24px 40px 24px;
+      margin-top: 40px;
+    }
+
     .hero-badge {
-      display:inline-flex; align-items:center; gap:8px;
-      padding:7px 18px; border-radius:30px;
-      background:rgba(0,212,255,0.07);
-      border:1px solid rgba(0,212,255,0.25);
-      font-size:0.76rem; font-weight:600; letter-spacing:1.5px;
-      color:var(--cyan); text-transform:uppercase; margin-bottom:22px;
-      animation:badgePulse 3s ease-in-out infinite;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(230, 74, 25, 0.15);
+      border: 1px solid rgba(255, 215, 0, 0.3);
+      padding: 8px 18px;
+      border-radius: 30px;
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      color: var(--gold-primary);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      animation: pulseGlow 3s infinite alternate;
     }
-    @keyframes badgePulse {
-      0%,100%{ box-shadow:0 0 0 0 rgba(0,212,255,0.15); }
-      50%    { box-shadow:0 0 0 10px rgba(0,212,255,0); }
+
+    @keyframes pulseGlow {
+      0% { box-shadow: 0 0 10px rgba(255, 215, 0, 0.1); }
+      100% { box-shadow: 0 0 20px rgba(255, 215, 0, 0.3); }
     }
-    .badge-dot { width:6px; height:6px; border-radius:50%; background:var(--accent); animation:blink 1.5s infinite; }
-    @keyframes blink { 0%,100%{opacity:1;} 50%{opacity:0.25;} }
 
     .hero-title {
-      font-size:clamp(2.4rem,5vw,4.2rem);
-      font-weight:800; line-height:1.08; letter-spacing:-1.5px; margin-bottom:16px;
-    }
-    .hero-title .hi {
-      display:block; font-size:0.55em; font-weight:400; letter-spacing:3px;
-      text-transform:uppercase; color:var(--text-dim); margin-bottom:8px;
-    }
-    .hero-title .name {
-      background:linear-gradient(135deg, #fff 0%, var(--cyan) 55%, var(--primary) 100%);
-      -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
+      font-size: 3.8rem;
+      line-height: 1.15;
+      margin-bottom: 20px;
+      text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+      color: #fff;
     }
 
-    .hero-roles { display:flex; flex-direction:column; gap:6px; margin-bottom:26px; }
-    .hero-role {
-      font-size:0.97rem; color:var(--text-dim); font-weight:400;
-      display:flex; align-items:center; gap:12px;
-    }
-    .role-dot {
-      width:5px; height:5px; border-radius:50%; flex-shrink:0;
-      background:linear-gradient(var(--cyan),var(--primary));
-    }
-    .role-hl { color:var(--cyan); font-weight:600; }
-
-    .hero-desc {
-      font-size:0.98rem; color:var(--text-dim); line-height:1.85;
-      max-width:440px; margin-bottom:38px;
-    }
-    .hero-actions { display:flex; gap:16px; flex-wrap:wrap; }
-
-    .btn {
-      display:inline-flex; align-items:center; gap:9px;
-      padding:13px 28px; border-radius:12px;
-      font-size:0.88rem; font-weight:600; text-decoration:none;
-      transition:all 0.3s ease; cursor:none; border:none; font-family:inherit;
-    }
-    .btn-primary {
-      background:linear-gradient(135deg, var(--primary) 0%, var(--cyan) 100%);
-      color:#fff; box-shadow:0 4px 20px var(--glow-p);
-    }
-    .btn-primary:hover {
-      transform:translateY(-3px);
-      box-shadow:0 8px 30px var(--glow-s), 0 0 50px rgba(0,212,255,0.2);
-    }
-    .btn-ghost {
-      background:rgba(255,255,255,0.04);
-      color:var(--text); border:1px solid rgba(255,255,255,0.1);
-      backdrop-filter:blur(8px);
-    }
-    .btn-ghost:hover {
-      background:rgba(0,212,255,0.08);
-      border-color:rgba(0,212,255,0.35);
-      color:var(--cyan); transform:translateY(-3px);
-      box-shadow:0 4px 20px rgba(0,212,255,0.15);
+    .hero-title span {
+      background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold-primary) 50%, var(--saffron-primary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
     }
 
-    /* =============================================
-       3D GLASS PROFILE CARD — MAIN FEATURE
-    ============================================= */
-    .hero-profile-zone {
-      display:flex; flex-direction:column; align-items:center;
-      gap:0; position:relative;
+    .hero-subtitle {
+      font-size: 1.25rem;
+      color: var(--text-muted);
+      max-width: 700px;
+      margin: 0 auto 40px auto;
+      font-weight: 300;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.4);
     }
 
-    /* Outer glow halo */
-    .profile-halo {
-      position:absolute; width:380px; height:480px;
-      border-radius:28px;
-      background:transparent;
-      box-shadow:
-        0 0 80px rgba(0,212,255,0.12),
-        0 0 160px rgba(124,92,255,0.08);
-      pointer-events:none; z-index:0;
-      animation:haloBreath 5s ease-in-out infinite;
-    }
-    @keyframes haloBreath {
-      0%,100%{ box-shadow:0 0 80px rgba(0,212,255,0.12), 0 0 160px rgba(124,92,255,0.08); }
-      50%    { box-shadow:0 0 120px rgba(0,212,255,0.2), 0 0 220px rgba(124,92,255,0.13); }
-    }
-
-    /* The 3D glass card */
-    .profile-3d-card {
-      position:relative; z-index:2;
-      width:320px;
-      border-radius:28px;
-      background:
-        linear-gradient(160deg, rgba(0,212,255,0.07) 0%, rgba(10,18,40,0.75) 30%, rgba(8,13,26,0.82) 100%);
-      border:1px solid rgba(0,212,255,0.18);
-      box-shadow:
-        0 0 0 1px rgba(124,92,255,0.1),
-        0 24px 80px rgba(0,0,0,0.6),
-        0 0 40px rgba(0,212,255,0.08),
-        inset 0 1px 0 rgba(0,212,255,0.2),
-        inset 0 -1px 0 rgba(124,92,255,0.1);
-      backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px);
-      overflow:hidden;
-      transform-style:preserve-3d;
-      transition:transform 0.2s ease, box-shadow 0.4s ease;
-      cursor:none;
+    /* Search Console widget */
+    .search-console {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-radius: 50px;
+      padding: 10px 14px 10px 30px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      box-shadow: var(--shadow-gold), 0 20px 40px rgba(0,0,0,0.4);
+      max-width: 860px;
+      margin: 0 auto;
+      text-align: left;
     }
 
-    /* Top shine stripe */
-    .profile-3d-card::before {
-      content:''; position:absolute; top:0; left:15%; width:70%; height:1px;
-      background:linear-gradient(90deg, transparent, rgba(0,212,255,0.6), rgba(127,255,212,0.4), transparent);
-      border-radius:50%; z-index:10;
+    .search-group {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      border-right: 1px solid rgba(255, 255, 255, 0.08);
+      padding-right: 16px;
     }
 
-    /* Animated scan line */
-    .profile-3d-card::after {
-      content:''; position:absolute; top:-100%; left:0; width:100%; height:40%;
-      background:linear-gradient(180deg, transparent, rgba(0,212,255,0.025), transparent);
-      z-index:9; animation:scanLine 4s ease-in-out infinite;
-      pointer-events:none;
-    }
-    @keyframes scanLine {
-      0%  { top:-40%; }
-      100%{ top:140%; }
+    .search-group:last-of-type {
+      border-right: none;
     }
 
-    /* Corner accent dots */
-    .profile-3d-card .corner {
-      position:absolute; width:10px; height:10px; z-index:11;
-    }
-    .corner-tl { top:14px; left:14px; border-top:2px solid var(--cyan); border-left:2px solid var(--cyan); border-radius:3px 0 0 0; }
-    .corner-tr { top:14px; right:14px; border-top:2px solid var(--cyan); border-right:2px solid var(--cyan); border-radius:0 3px 0 0; }
-    .corner-bl { bottom:14px; left:14px; border-bottom:2px solid var(--primary); border-left:2px solid var(--primary); border-radius:0 0 0 3px; }
-    .corner-br { bottom:14px; right:14px; border-bottom:2px solid var(--primary); border-right:2px solid var(--primary); border-radius:0 0 3px 0; }
-
-    /* Photo area — 70% of card */
-    .profile-photo-area {
-      width:100%; height:336px; /* 70% of ~480px total card */
-      position:relative; overflow:hidden;
-    }
-    .profile-photo-area img {
-      width:100%; height:100%;
-      object-fit:cover; object-position:top center;
-      display:block;
-      transition:transform 0.6s cubic-bezier(0.16,1,0.3,1), filter 0.4s;
-      filter:brightness(1.02) contrast(1.04) saturate(1.08);
-    }
-    .profile-3d-card:hover .profile-photo-area img {
-      transform:scale(1.05);
-      filter:brightness(1.06) contrast(1.06) saturate(1.12);
+    .search-group label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gold-primary);
+      margin-bottom: 4px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 6px;
     }
 
-    /* Gradient overlay on photo bottom */
-    .photo-overlay {
-      position:absolute; bottom:0; left:0; right:0; height:120px;
-      background:linear-gradient(0deg,
-        rgba(8,13,26,0.95) 0%,
-        rgba(8,13,26,0.6) 50%,
-        transparent 100%);
-      pointer-events:none;
+    .search-group select,
+    .search-group input {
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 0.95rem;
+      outline: none;
+      width: 100%;
+      cursor: pointer;
+      font-weight: 500;
     }
 
-    /* AI tag floating on photo */
-    .photo-ai-tag {
-      position:absolute; top:16px; right:16px;
-      display:flex; align-items:center; gap:6px;
-      padding:5px 12px; border-radius:8px;
-      background:rgba(8,13,26,0.75);
-      border:1px solid rgba(0,212,255,0.35);
-      backdrop-filter:blur(8px);
-      font-size:0.68rem; font-weight:700; color:var(--cyan);
-      text-transform:uppercase; letter-spacing:1px; z-index:5;
-    }
-    .photo-ai-tag i { font-size:0.65rem; }
-
-    /* Card info footer — 30% of card */
-    .profile-card-info {
-      padding:20px 22px 24px;
-      position:relative; z-index:5;
+    .search-group select option {
+      background-color: var(--bg-dark);
+      color: #fff;
     }
 
-    /* Status bar */
-    .card-status-bar {
-      display:flex; align-items:center; justify-content:space-between;
-      margin-bottom:14px;
-    }
-    .status-pill {
-      display:flex; align-items:center; gap:6px;
-      padding:4px 12px; border-radius:20px;
-      background:rgba(127,255,212,0.08);
-      border:1px solid rgba(127,255,212,0.2);
-      font-size:0.7rem; font-weight:600; color:var(--accent);
-    }
-    .status-dot-green {
-      width:6px; height:6px; border-radius:50%;
-      background:#3DDB8C; box-shadow:0 0 6px #3DDB8C;
-      animation:blink 1.8s infinite;
-    }
-    .card-id {
-      font-family:'Fira Code',monospace; font-size:0.65rem;
-      color:var(--text-dim); opacity:0.6;
+    .search-console button {
+      border-radius: 40px;
+      padding: 16px 36px;
+      font-size: 0.9rem;
     }
 
-    /* Name row */
-    .card-name {
-      font-size:1.15rem; font-weight:800; color:var(--text);
-      letter-spacing:-0.3px; margin-bottom:3px;
-    }
-    .card-role-tag {
-      font-size:0.75rem; color:var(--text-dim); font-weight:400;
-      margin-bottom:14px; letter-spacing:0.3px;
-    }
-
-    /* Cyan separator */
-    .card-divider {
-      width:100%; height:1px; margin-bottom:14px;
-      background:linear-gradient(90deg, var(--cyan), var(--primary), transparent);
-      opacity:0.25;
+    /* --------------------------------------------------
+       TEMPLE PACKAGES SECTION
+       -------------------------------------------------- */
+    .packages-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+      z-index: 10;
     }
 
-    /* Skill chips in card */
-    .card-chips {
-      display:flex; flex-wrap:wrap; gap:6px;
-    }
-    .card-chip {
-      padding:3px 10px; border-radius:6px; font-size:0.65rem; font-weight:600;
-      letter-spacing:0.5px; text-transform:uppercase;
-    }
-    .chip-cyan  { background:rgba(0,212,255,0.08); color:var(--cyan); border:1px solid rgba(0,212,255,0.2); }
-    .chip-purple{ background:rgba(124,92,255,0.1); color:var(--primary); border:1px solid rgba(124,92,255,0.25); }
-    .chip-mint  { background:rgba(127,255,212,0.08); color:var(--accent); border:1px solid rgba(127,255,212,0.2); }
-
-    /* Floating decorative chips outside card */
-    .float-chip {
-      position:absolute; padding:9px 16px;
-      background:rgba(8,15,35,0.8);
-      border:1px solid rgba(0,212,255,0.2);
-      backdrop-filter:blur(12px); border-radius:12px;
-      font-size:0.76rem; font-weight:600; color:var(--text);
-      box-shadow:0 8px 24px rgba(0,0,0,0.4), 0 0 12px rgba(0,212,255,0.05);
-      display:flex; align-items:center; gap:8px; z-index:3;
-      white-space:nowrap;
-    }
-    .float-chip i { color:var(--cyan); font-size:0.8rem; }
-    .chip-1 { top:-18px; left:-75px; animation:chipFloat 5s ease-in-out infinite; }
-    .chip-2 { bottom:60px; left:-90px; animation:chipFloat 6s ease-in-out infinite 1.2s; }
-    .chip-3 { top:80px; right:-85px; animation:chipFloat 4.5s ease-in-out infinite 0.6s; }
-    .chip-4 { bottom:120px; right:-80px; animation:chipFloat 5.5s ease-in-out infinite 0.3s; }
-    @keyframes chipFloat {
-      0%,100%{ transform:translateY(0) rotate(-1deg); }
-      50%    { transform:translateY(-10px) rotate(1deg); }
+    .package-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: var(--transition-smooth);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      flex-direction: column;
+      position: relative;
     }
 
-    /* Glow ring behind card (decorative) */
-    .profile-glow-ring {
-      position:absolute; width:320px; height:480px;
-      border-radius:28px; z-index:1; pointer-events:none;
-      background:linear-gradient(135deg, var(--primary), var(--cyan));
-      opacity:0; filter:blur(25px);
-      transition:opacity 0.4s;
-    }
-    .hero-profile-zone:hover .profile-glow-ring { opacity:0.12; }
-
-    /* =============================================
-       ABOUT SECTION
-    ============================================= */
-    .about-grid {
-      display:grid; grid-template-columns:1.15fr 1fr; gap:50px; align-items:start;
-    }
-    .about-card { padding:42px; }
-    .about-text { font-size:0.98rem; color:var(--text-dim); line-height:1.92; margin-bottom:20px; }
-    .about-highlights {
-      display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:22px;
-    }
-    .highlight-item {
-      display:flex; align-items:center; gap:10px;
-      padding:12px 14px; border-radius:10px;
-      background:rgba(0,212,255,0.04); border:1px solid rgba(0,212,255,0.1);
-      font-size:0.83rem; color:var(--text-dim);
-      transition:all 0.3s;
-    }
-    .highlight-item:hover {
-      background:rgba(0,212,255,0.09); color:var(--text);
-      border-color:rgba(0,212,255,0.25); transform:translateX(3px);
-    }
-    .highlight-item i { color:var(--cyan); width:15px; }
-
-    .edu-card { padding:34px; }
-    .edu-item {
-      display:flex; gap:16px; align-items:flex-start;
-      margin-bottom:26px; padding-bottom:26px;
-      border-bottom:1px solid var(--glass-bd);
-    }
-    .edu-item:last-child { border:none; margin:0; padding:0; }
-    .edu-icon {
-      width:44px; height:44px; border-radius:12px; flex-shrink:0;
-      background:linear-gradient(135deg, var(--primary), var(--cyan));
-      display:flex; align-items:center; justify-content:center;
-      font-size:1rem; box-shadow:0 4px 12px var(--glow-p);
-    }
-    .edu-degree { font-size:0.97rem; font-weight:700; color:var(--text); margin-bottom:3px; }
-    .edu-inst { font-size:0.85rem; color:var(--cyan); font-weight:500; margin-bottom:3px; }
-    .edu-meta { font-family:'Fira Code',monospace; font-size:0.72rem; color:var(--text-dim); }
-
-    .objective-card { padding:32px; margin-top:18px; }
-    .objective-text {
-      font-size:0.93rem; color:var(--text-dim); line-height:1.9;
-      border-left:3px solid; border-image:linear-gradient(180deg, var(--cyan), var(--primary)) 1;
-      padding-left:20px; font-style:italic;
+    .package-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, var(--saffron-primary), var(--gold-primary));
+      opacity: 0;
+      transition: var(--transition-smooth);
     }
 
-    /* =============================================
-       SKILLS SECTION
-    ============================================= */
-    .skills-grid {
-      display:grid; grid-template-columns:repeat(auto-fill,minmax(148px,1fr)); gap:14px;
-    }
-    .skill-card {
-      padding:22px 16px; border-radius:16px; text-align:center;
-      background:var(--card-bg); border:1px solid var(--glass-bd);
-      backdrop-filter:blur(10px);
-      transition:all 0.35s cubic-bezier(0.16,1,0.3,1);
-      cursor:none; transform-style:preserve-3d;
-    }
-    .skill-card:hover {
-      transform:translateY(-8px) rotateX(4deg) scale(1.02);
-      border-color:rgba(0,212,255,0.35);
-      box-shadow:0 16px 40px rgba(0,0,0,0.4), 0 0 20px rgba(0,212,255,0.1);
-    }
-    .skill-icon-wrap {
-      width:50px; height:50px; border-radius:13px;
-      display:flex; align-items:center; justify-content:center;
-      margin:0 auto 13px; font-size:1.45rem;
-      background:linear-gradient(135deg, rgba(0,212,255,0.1), rgba(124,92,255,0.08));
-      border:1px solid rgba(0,212,255,0.14); transition:all 0.35s;
-    }
-    .skill-card:hover .skill-icon-wrap {
-      background:linear-gradient(135deg, rgba(0,212,255,0.2), rgba(124,92,255,0.15));
-      box-shadow:0 0 18px rgba(0,212,255,0.15);
-    }
-    .skill-name { font-size:0.83rem; font-weight:600; color:var(--text); }
-    .skill-level { margin-top:10px; height:2px; border-radius:2px; background:rgba(255,255,255,0.05); overflow:hidden; }
-    .skill-level-fill {
-      height:100%; border-radius:2px;
-      background:linear-gradient(90deg, var(--primary), var(--cyan));
-      width:0; transition:width 1.3s cubic-bezier(0.16,1,0.3,1);
-    }
-    .skill-card.in-view .skill-level-fill { width:var(--level); }
-
-    /* =============================================
-       PROJECTS
-    ============================================= */
-    .projects-grid {
-      display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr)); gap:26px;
-    }
-    .project-card {
-      padding:36px; border-radius:20px;
-      background:var(--card-bg); border:1px solid var(--glass-bd);
-      backdrop-filter:blur(14px);
-      transform-style:preserve-3d; transition:all 0.25s ease;
-      overflow:hidden; cursor:none; position:relative;
-    }
-    .project-card::before {
-      content:''; position:absolute; inset:0;
-      background:linear-gradient(135deg, rgba(0,212,255,0.03) 0%, transparent 60%);
-      pointer-events:none;
-    }
-    .project-shine {
-      position:absolute; top:0; left:-100%; width:60%; height:100%;
-      background:linear-gradient(90deg,transparent,rgba(0,212,255,0.04),transparent);
-      transform:skewX(-15deg); transition:left 0.65s ease; pointer-events:none;
-    }
-    .project-card:hover .project-shine { left:150%; }
-    .project-card:hover {
-      box-shadow:0 20px 60px rgba(0,0,0,0.5), 0 0 30px rgba(0,212,255,0.08);
-      border-color:rgba(0,212,255,0.22);
-    }
-    .project-chip {
-      display:inline-flex; align-items:center; gap:6px;
-      padding:4px 12px; border-radius:6px; font-size:0.68rem; font-weight:700;
-      text-transform:uppercase; letter-spacing:1px; margin-bottom:16px;
-    }
-    .chip-ai  { background:rgba(124,92,255,0.12); color:var(--primary); border:1px solid rgba(124,92,255,0.28); }
-    .chip-web { background:rgba(0,212,255,0.09);  color:var(--cyan);    border:1px solid rgba(0,212,255,0.22); }
-    .chip-iot { background:rgba(127,255,212,0.09);color:var(--accent);  border:1px solid rgba(127,255,212,0.22); }
-    .project-title { font-size:1.15rem; font-weight:700; color:var(--text); margin-bottom:7px; }
-    .project-stack {
-      font-family:'Fira Code',monospace; font-size:0.74rem;
-      color:var(--cyan); margin-bottom:16px; display:block;
-    }
-    .project-points { list-style:none; }
-    .project-points li {
-      padding-left:18px; position:relative;
-      margin-bottom:8px; color:var(--text-dim); font-size:0.88rem; line-height:1.65;
-    }
-    .project-points li::before { content:'▸'; position:absolute; left:0; color:var(--cyan); }
-
-    /* =============================================
-       CERTIFICATIONS TIMELINE
-    ============================================= */
-    .cert-timeline { position:relative; padding-left:32px; }
-    .cert-timeline::before {
-      content:''; position:absolute; left:0; top:0; bottom:0; width:2px;
-      background:linear-gradient(180deg, var(--cyan), var(--primary), var(--accent));
-      border-radius:2px;
-    }
-    .cert-item { position:relative; margin-bottom:24px; }
-    .cert-item::before {
-      content:''; position:absolute; left:-36px; top:20px;
-      width:9px; height:9px; border-radius:50%;
-      background:linear-gradient(135deg, var(--cyan), var(--primary));
-      box-shadow:0 0 10px var(--glow-s); border:2px solid var(--bg);
-    }
-    .cert-card {
-      padding:26px 30px; border-radius:16px;
-      background:var(--card-bg); border:1px solid var(--glass-bd);
-      backdrop-filter:blur(12px); transition:all 0.35s; cursor:none;
-    }
-    .cert-card:hover {
-      transform:translateX(8px);
-      border-color:rgba(0,212,255,0.28);
-      box-shadow:0 8px 30px rgba(0,0,0,0.3), 0 0 20px rgba(0,212,255,0.07);
-    }
-    .cert-name  { font-size:0.97rem; font-weight:700; color:var(--text); margin-bottom:4px; }
-    .cert-org   { font-size:0.85rem; color:var(--cyan); font-weight:500; margin-bottom:5px; }
-    .cert-year  { font-family:'Fira Code',monospace; font-size:0.72rem; color:var(--text-dim); }
-    .cert-badge {
-      display:inline-block; padding:2px 10px; border-radius:5px; font-size:0.66rem;
-      font-weight:700; margin-top:8px; text-transform:uppercase; letter-spacing:1px;
-      background:rgba(127,255,212,0.08); color:var(--accent); border:1px solid rgba(127,255,212,0.2);
+    .package-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--border-glass-hover);
+      box-shadow: var(--shadow-gold-heavy), 0 15px 30px rgba(0,0,0,0.5);
     }
 
-    /* =============================================
-       CONTACT
-    ============================================= */
-    .contact-grid {
-      display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:start;
+    .package-card:hover::before {
+      opacity: 1;
     }
-    .contact-form-card { padding:44px; }
-    .form-row { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-    .form-group { display:flex; flex-direction:column; gap:7px; margin-bottom:16px; }
-    .form-label { font-size:0.76rem; font-weight:600; color:var(--text-dim); letter-spacing:0.4px; }
-    .form-input, .form-textarea {
-      background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08);
-      border-radius:10px; padding:13px 16px; color:var(--text);
-      font-family:inherit; font-size:0.9rem; transition:all 0.3s; outline:none;
-    }
-    .form-input::placeholder, .form-textarea::placeholder { color:rgba(136,153,187,0.6); }
-    .form-input:focus, .form-textarea:focus {
-      border-color:rgba(0,212,255,0.4);
-      box-shadow:0 0 0 3px rgba(0,212,255,0.07), 0 0 20px rgba(0,212,255,0.05);
-      background:rgba(0,212,255,0.03);
-    }
-    .form-textarea { resize:vertical; min-height:130px; }
 
-    .contact-info-card { padding:34px; }
-    .contact-link-item {
-      display:flex; align-items:center; gap:16px;
-      padding:16px 18px; border-radius:14px; text-decoration:none;
-      background:rgba(255,255,255,0.02); border:1px solid var(--glass-bd);
-      margin-bottom:12px; color:var(--text-dim); transition:all 0.3s;
+    .package-img-wrap {
+      height: 200px;
+      position: relative;
+      overflow: hidden;
     }
-    .contact-link-item:hover {
-      background:rgba(0,212,255,0.06); border-color:rgba(0,212,255,0.25);
-      color:var(--text); transform:translateX(6px);
-    }
-    .contact-link-icon {
-      width:42px; height:42px; border-radius:11px; flex-shrink:0;
-      display:flex; align-items:center; justify-content:center;
-      background:linear-gradient(135deg, var(--primary), var(--cyan));
-      color:#fff; font-size:0.95rem; box-shadow:0 4px 12px var(--glow-p);
-    }
-    .contact-link-label { font-size:0.74rem; color:var(--text-dim); margin-bottom:1px; }
-    .contact-link-value { font-size:0.9rem; font-weight:600; color:var(--text); }
 
-    /* =============================================
-       FOOTER
-    ============================================= */
+    .package-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .package-card:hover .package-img {
+      transform: scale(1.1);
+    }
+
+    .package-img-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to top, rgba(9, 8, 13, 0.8) 0%, transparent 60%);
+    }
+
+    .package-badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: linear-gradient(135deg, var(--saffron-dark) 0%, var(--saffron-primary) 100%);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 4px;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .package-rating {
+      position: absolute;
+      bottom: 12px;
+      right: 16px;
+      background: rgba(5, 4, 6, 0.7);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 4px 8px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      color: var(--gold-primary);
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .package-rating span {
+      color: #fff;
+    }
+
+    .package-content {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .package-duration {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--gold-primary);
+      font-weight: 600;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .package-title {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: #fff;
+      line-height: 1.3;
+    }
+
+    .package-description {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      font-weight: 300;
+      flex: 1;
+    }
+
+    .package-features {
+      list-style: none;
+      margin-bottom: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 16px;
+    }
+
+    .package-feature-item {
+      font-size: 0.8rem;
+      color: var(--text-light);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .package-feature-item i {
+      color: var(--saffron-light);
+      font-size: 0.85rem;
+    }
+
+    .package-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 16px;
+      margin-top: auto;
+    }
+
+    .package-price-box {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .price-label {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 1px;
+    }
+
+    .price-amt {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--gold-primary);
+      font-family: var(--font-heading);
+    }
+
+    .package-btn {
+      padding: 10px 18px;
+      border-radius: 20px;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      border: 1px solid var(--gold-primary);
+      background: transparent;
+      color: var(--gold-primary);
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .package-btn:hover {
+      background: var(--gold-primary);
+      color: var(--bg-darker);
+      box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+    }
+
+    /* --------------------------------------------------
+       VEHICLES FLEET SECTION
+       -------------------------------------------------- */
+    .fleet-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .fleet-card {
+      background: var(--bg-glass);
+      border: 1px solid var(--border-glass);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: var(--transition-smooth);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .fleet-card:hover {
+      transform: scale(1.02);
+      border-color: var(--border-glass-hover);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    }
+
+    .fleet-img-wrap {
+      height: 180px;
+      position: relative;
+      overflow: hidden;
+      background: #000;
+    }
+
+    .fleet-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.85;
+      transition: var(--transition-smooth);
+    }
+
+    .fleet-card:hover .fleet-img {
+      opacity: 1;
+      transform: scale(1.05);
+    }
+
+    .fleet-class {
+      position: absolute;
+      bottom: 12px;
+      left: 16px;
+      background: rgba(230, 74, 25, 0.85);
+      color: #fff;
+      font-size: 0.65rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 4px;
+      letter-spacing: 1px;
+    }
+
+    .fleet-content {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .fleet-title {
+      font-size: 1.15rem;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .fleet-specs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      padding-bottom: 14px;
+    }
+
+    .spec-item {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .spec-item i {
+      color: var(--gold-primary);
+      width: 14px;
+    }
+
+    .fleet-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 300;
+      margin-bottom: 16px;
+      flex: 1;
+    }
+
+    .fleet-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+    }
+
+    .fleet-rate {
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      color: var(--gold-primary);
+      font-weight: 700;
+    }
+
+    .fleet-rate span {
+      font-size: 0.65rem;
+      font-family: var(--font-body);
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .fleet-btn {
+      background: transparent;
+      border: 1px dashed var(--saffron-primary);
+      color: var(--saffron-light);
+      padding: 6px 14px;
+      border-radius: 15px;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition-smooth);
+    }
+
+    .fleet-btn:hover {
+      background: var(--saffron-primary);
+      color: #fff;
+      border-style: solid;
+      box-shadow: 0 0 10px rgba(230, 74, 25, 0.4);
+    }
+
+    /* --------------------------------------------------
+       WHY CHOOSE US (DIVINE EXPERIENCES)
+       -------------------------------------------------- */
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+      z-index: 10;
+    }
+
+    .experience-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      transition: var(--transition-smooth);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .experience-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255, 215, 0, 0.05) 0%, transparent 60%);
+      transition: var(--transition-smooth);
+      pointer-events: none;
+    }
+
+    .experience-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--border-glass-hover);
+    }
+
+    .experience-icon-box {
+      width: 70px;
+      height: 70px;
+      margin: 0 auto 20px auto;
+      background: linear-gradient(135deg, rgba(230, 74, 25, 0.15) 0%, rgba(255, 215, 0, 0.05) 100%);
+      border: 1px solid var(--border-glass);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      color: var(--gold-primary);
+      transition: var(--transition-smooth);
+    }
+
+    .experience-card:hover .experience-icon-box {
+      transform: rotateY(180deg);
+      background: linear-gradient(135deg, var(--saffron-primary) 0%, var(--gold-dark) 100%);
+      color: #fff;
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+    }
+
+    .experience-card-title {
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+
+    .experience-card-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 300;
+    }
+
+    /* --------------------------------------------------
+       BOOKING & CONTACT FORM SECTION
+       -------------------------------------------------- */
+    .contact-container {
+      display: grid;
+      grid-template-columns: 4fr 5fr;
+      gap: 40px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass);
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: var(--shadow-gold), 0 20px 40px rgba(0,0,0,0.5);
+      position: relative;
+      z-index: 10;
+    }
+
+    .contact-info-panel {
+      background: linear-gradient(135deg, rgba(136, 14, 79, 0.8) 0%, rgba(37, 12, 12, 0.95) 100%), 
+                  url('images/tirumula.jpg') center/cover no-repeat;
+      padding: 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+
+    .info-header h3 {
+      font-size: 2rem;
+      color: #fff;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .info-header p {
+      color: var(--saffron-light);
+      font-size: 1.05rem;
+      font-weight: 300;
+      font-style: italic;
+    }
+
+    .info-details-list {
+      list-style: none;
+      margin: 40px 0;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .info-icon {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: rgba(255, 215, 0, 0.1);
+      border: 1px solid var(--border-glass);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-primary);
+      font-size: 1.1rem;
+    }
+
+    .info-text h4 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      letter-spacing: 1px;
+    }
+
+    .info-text p {
+      font-size: 0.95rem;
+      color: #fff;
+      font-weight: 500;
+    }
+
+    .contact-socials {
+      display: flex;
+      gap: 12px;
+    }
+
+    .social-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      transition: var(--transition-smooth);
+    }
+
+    .social-btn:hover {
+      background: var(--gold-primary);
+      color: var(--bg-darker);
+      transform: translateY(-2px);
+    }
+
+    .booking-form-panel {
+      padding: 50px;
+    }
+
+    .form-title {
+      font-size: 1.8rem;
+      color: #fff;
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    .form-title::after {
+      content: '';
+      display: block;
+      width: 50px;
+      height: 2px;
+      background: var(--gold-primary);
+      margin-top: 8px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 24px;
+    }
+
+    .form-group-full {
+      grid-column: span 2;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .form-group label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 12px 16px;
+      color: #fff;
+      font-size: 0.95rem;
+      outline: none;
+      transition: var(--transition-smooth);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold-primary);
+      background: rgba(255, 255, 255, 0.06);
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.1);
+    }
+
+    .form-group select option {
+      background: var(--bg-dark);
+      color: #fff;
+    }
+
+    .booking-form-panel button {
+      width: 100%;
+      justify-content: center;
+      padding: 16px;
+      font-size: 0.95rem;
+    }
+
+    /* --------------------------------------------------
+       FOOTER SECTION
+       -------------------------------------------------- */
     footer {
-      border-top:1px solid rgba(0,212,255,0.08); padding:50px 40px 28px;
-      position:relative; z-index:1;
-    }
-    .footer-inner {
-      max-width:1280px; margin:0 auto;
-      display:grid; grid-template-columns:2fr 1fr 1fr; gap:40px; margin-bottom:36px;
-    }
-    .footer-brand-name {
-      font-size:1.1rem; font-weight:800; margin-bottom:10px;
-      background:linear-gradient(90deg,var(--cyan),var(--primary));
-      -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
-    }
-    .footer-brand-desc { font-size:0.85rem; color:var(--text-dim); line-height:1.75; }
-    .footer-col-title {
-      font-size:0.74rem; font-weight:700; text-transform:uppercase;
-      letter-spacing:2px; color:var(--text-dim); margin-bottom:16px;
-    }
-    .footer-col a {
-      display:flex; align-items:center; gap:9px;
-      color:var(--text-dim); text-decoration:none;
-      font-size:0.86rem; margin-bottom:10px; transition:all 0.3s;
-    }
-    .footer-col a:hover { color:var(--cyan); transform:translateX(3px); }
-    .footer-col a i { width:16px; text-align:center; color:var(--cyan); }
-    .footer-bottom {
-      max-width:1280px; margin:0 auto; padding-top:20px;
-      border-top:1px solid rgba(255,255,255,0.04);
-      display:flex; align-items:center; justify-content:space-between;
-      font-size:0.8rem; color:var(--text-dim);
-    }
-    .footer-bottom .grad-text {
-      background:linear-gradient(90deg,var(--cyan),var(--primary));
-      -webkit-background-clip:text; -webkit-text-fill-color:transparent;
-      background-clip:text; font-weight:700;
+      background: var(--bg-darker);
+      border-top: 1px solid var(--border-glass);
+      padding: 60px 0 30px 0;
+      position: relative;
+      z-index: 10;
     }
 
-    /* =============================================
-       RESPONSIVE
-    ============================================= */
-    @media(max-width:1000px){
-      .hero-grid { grid-template-columns:1fr; text-align:center; gap:60px; }
-      .hero-profile-zone { order:-1; }
-      .hero-desc { margin:0 auto 32px; }
-      .hero-roles { align-items:center; }
-      .hero-actions { justify-content:center; }
-      .float-chip { display:none; }
-      .about-grid { grid-template-columns:1fr; }
-      .contact-grid { grid-template-columns:1fr; }
-      .footer-inner { grid-template-columns:1fr; }
-      .footer-bottom { flex-direction:column; gap:6px; text-align:center; }
-      .nav-links { display:none; }
-      .nav-toggle { display:block; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 2fr;
+      gap: 40px;
+      margin-bottom: 40px;
     }
-    @media(max-width:640px){
-      .container { padding:0 20px; }
-      footer { padding:40px 20px 24px; }
-      section { padding:80px 0 40px; }
-      .hero-title { font-size:2.1rem; }
-      .projects-grid { grid-template-columns:1fr; }
-      .form-row { grid-template-columns:1fr; }
-      .skills-grid { grid-template-columns:repeat(2,1fr); }
-      .profile-3d-card { width:280px; }
-      .profile-photo-area { height:295px; }
+
+    .footer-brand h4 {
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+      color: #fff;
+    }
+
+    .footer-brand p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      font-weight: 300;
+    }
+
+    .footer-col h5 {
+      font-size: 1rem;
+      color: var(--gold-primary);
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 12px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-primary);
+      padding-left: 4px;
+    }
+
+    .footer-newsletter p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      font-weight: 300;
+    }
+
+    .newsletter-form {
+      display: flex;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 30px;
+      overflow: hidden;
+      padding: 4px;
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      padding: 10px 16px;
+      color: #fff;
+      font-size: 0.85rem;
+      outline: none;
+    }
+
+    .newsletter-form button {
+      background: var(--gold-primary);
+      color: var(--bg-darker);
+      border: none;
+      padding: 0 20px;
+      border-radius: 26px;
+      font-weight: 700;
+      font-size: 0.75rem;
+      cursor: pointer;
+      text-transform: uppercase;
+      transition: var(--transition-smooth);
+    }
+
+    .newsletter-form button:hover {
+      background: #fff;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      padding-top: 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .footer-policy {
+      display: flex;
+      gap: 20px;
+    }
+
+    /* --------------------------------------------------
+       MEDITATIVE AUDIO CONTROL
+       -------------------------------------------------- */
+    .audio-widget {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      background: rgba(18, 12, 20, 0.85);
+      border: 1px solid var(--border-glass);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 8px 16px;
+      border-radius: 40px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+      z-index: 100;
+      transition: var(--transition-smooth);
+    }
+
+    .audio-widget:hover {
+      border-color: var(--border-glass-hover);
+      transform: translateY(-2px);
+    }
+
+    .audio-icon-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--saffron-primary), var(--gold-dark));
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      cursor: pointer;
+      outline: none;
+      box-shadow: 0 2px 8px rgba(230, 74, 25, 0.3);
+    }
+
+    .audio-icon-btn.playing {
+      animation: pulseOm 1.5s infinite alternate;
+    }
+
+    @keyframes pulseOm {
+      0% { transform: scale(1); box-shadow: 0 0 5px rgba(255, 215, 0, 0.2); }
+      100% { transform: scale(1.1); box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); }
+    }
+
+    .audio-text {
+      font-size: 0.7rem;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--text-light);
+    }
+
+    .audio-wave {
+      display: flex;
+      align-items: flex-end;
+      gap: 3px;
+      height: 12px;
+    }
+
+    .audio-bar {
+      width: 2px;
+      background-color: var(--gold-primary);
+      height: 2px;
+      border-radius: 2px;
+      transition: height 0.3s ease;
+    }
+
+    .audio-widget.playing .audio-bar:nth-child(1) { animation: wave 1.2s infinite 0.1s alternate; }
+    .audio-widget.playing .audio-bar:nth-child(2) { animation: wave 1.2s infinite 0.4s alternate; }
+    .audio-widget.playing .audio-bar:nth-child(3) { animation: wave 1.2s infinite 0.2s alternate; }
+    .audio-widget.playing .audio-bar:nth-child(4) { animation: wave 1.2s infinite 0.5s alternate; }
+
+    @keyframes wave {
+      0% { height: 2px; }
+      100% { height: 12px; }
+    }
+
+    /* --------------------------------------------------
+       WHATSAPP FLOATING CTA
+       -------------------------------------------------- */
+    .whatsapp-btn {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #25D366;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 1.6rem;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.3);
+      z-index: 100;
+      transition: var(--transition-smooth);
+      cursor: pointer;
+    }
+
+    .whatsapp-btn:hover {
+      transform: translateY(-5px) scale(1.05);
+      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.5);
+    }
+
+    /* --------------------------------------------------
+       INTERACTIVE SUCCESS MODAL
+       -------------------------------------------------- */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(5,4,6,0.85);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      opacity: 0;
+      pointer-events: none;
+      transition: var(--transition-smooth);
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-glass-hover);
+      border-radius: 24px;
+      padding: 40px;
+      max-width: 500px;
+      width: 90%;
+      text-align: center;
+      box-shadow: var(--shadow-gold-heavy);
+      transform: scale(0.9);
+      transition: var(--transition-smooth);
+    }
+
+    .modal-overlay.active .modal-card {
+      transform: scale(1);
+    }
+
+    .modal-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: rgba(255, 215, 0, 0.1);
+      border: 2px solid var(--gold-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px auto;
+      font-size: 2.2rem;
+      color: var(--gold-primary);
+    }
+
+    .modal-title {
+      font-size: 1.8rem;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+
+    .modal-text {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    /* --------------------------------------------------
+       RESPONSIVE DESIGN ADAPTATIONS
+       -------------------------------------------------- */
+    @media (max-width: 1024px) {
+      .packages-grid,
+      .fleet-grid,
+      .experience-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero-title {
+        font-size: 3rem;
+      }
+      .contact-container {
+        grid-template-columns: 1fr;
+      }
+      .contact-info-panel {
+        padding: 40px;
+        min-height: 350px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .section-padding {
+        padding: 60px 0;
+      }
+      .nav-links {
+        display: none; /* Mobile navigation toggle can be implemented */
+      }
+      .mobile-menu-btn {
+        display: block;
+      }
+      .search-console {
+        flex-direction: column;
+        border-radius: 24px;
+        padding: 24px;
+        gap: 20px;
+      }
+      .search-group {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        padding-right: 0;
+        padding-bottom: 12px;
+        width: 100%;
+      }
+      .search-console button {
+        width: 100%;
+      }
+      .packages-grid,
+      .fleet-grid,
+      .experience-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-title {
+        font-size: 2.3rem;
+      }
+      .hero-subtitle {
+        font-size: 1.05rem;
+        margin-bottom: 24px;
+      }
+      .booking-form-panel {
+        padding: 30px;
+      }
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+      .form-group-full {
+        grid-column: span 1;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-bottom {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+      }
     }
   </style>
 </head>
 <body>
 
-<!-- Custom Cursor -->
-<div id="cursor"></div>
-<div id="cursor-ring"></div>
-<div id="mouse-glow"></div>
+  <!-- Background Atmos Canvas -->
+  <canvas id="atmosphere-canvas"></canvas>
 
-<!-- Aurora Canvas -->
-<canvas id="aurora-canvas"></canvas>
-
-<!-- ======================== NAV ======================== -->
-<nav id="navbar">
-  <div class="nav-inner">
-    <a href="#home" class="nav-logo">
-      <img src="./portfolioimage.jpeg" alt="KS" class="nav-logo-img"
-           onerror="this.src='data:image/svg+xml,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'><rect width=\'100\' height=\'100\' rx=\'50\' fill=\'%237C5CFF\'/><text x=\'50\' y=\'66\' font-family=\'sans-serif\' font-size=\'36\' font-weight=\'bold\' fill=\'white\' text-anchor=\'middle\'>KS</text></svg>'">
-      <span class="nav-logo-text">Komala Supriya</span>
-    </a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#certifications">Certifications</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
-  </div>
-</nav>
-
-<div class="page">
-
-<!-- ======================== HERO ======================== -->
-<section id="home">
-  <div class="container">
-    <div class="hero-grid">
-
-      <!-- LEFT: Hero Text -->
-      <div class="hero-content">
-        <div class="hero-badge reveal up delay-1">
-          <span class="badge-dot"></span>
-          Available for Opportunities
-        </div>
-        <h1 class="hero-title reveal up delay-2">
-          <span class="hi">Hi, I'm</span>
-          <span class="name">Komala Supriya</span>
-        </h1>
-        <div class="hero-roles reveal up delay-3">
-          <div class="hero-role"><span class="role-dot"></span><span>AI & Data Science <span class="role-hl">Graduate</span></span></div>
-          <div class="hero-role"><span class="role-dot"></span><span>Java <span class="role-hl">Full Stack Developer</span></span></div>
-          <div class="hero-role"><span class="role-dot"></span><span>Frontend <span class="role-hl">Developer</span></span></div>
-        </div>
-        <p class="hero-desc reveal up delay-3">
-          Results-driven CSE graduate passionate about bridging Artificial Intelligence and Full Stack Engineering. I build intelligent, scalable solutions — from IoT sensor networks to data-driven web applications.
-        </p>
-        <div class="hero-actions reveal up delay-4">
-          <a href="#projects" class="btn btn-primary">
-            <i class="fas fa-rocket"></i> View Projects
-          </a>
-          <a href="./Supriya_JavaDeveloper .pdf" target="_blank" class="btn btn-ghost">
-            <i class="fas fa-download"></i> Download Resume
-          </a>
-        </div>
-      </div>
-
-      <!-- RIGHT: 3D Glass Profile Card -->
-      <div class="hero-profile-zone reveal right delay-2">
-        <!-- Floating chips -->
-        <div class="float-chip chip-1"><i class="fas fa-brain"></i> AI / ML</div>
-        <div class="float-chip chip-2"><i class="fab fa-java"></i> Java Dev</div>
-        <div class="float-chip chip-3"><i class="fas fa-microchip"></i> IoT</div>
-        <div class="float-chip chip-4"><i class="fab fa-python"></i> Python</div>
-
-        <!-- Background glow ring -->
-        <div class="profile-halo"></div>
-        <div class="profile-glow-ring"></div>
-
-        <!-- The Main 3D Glass Card -->
-        <div class="profile-3d-card" id="profileCard">
-          <!-- Corner accents -->
-          <div class="corner corner-tl"></div>
-          <div class="corner corner-tr"></div>
-          <div class="corner corner-bl"></div>
-          <div class="corner corner-br"></div>
-
-          <!-- Photo (70% of card) -->
-          <div class="profile-photo-area">
-            <img src="./portfolioimage.jpeg" alt="Komala Supriya"
-                 onerror="this.style.display='none'; this.parentElement.style.background='linear-gradient(160deg,rgba(0,212,255,0.1),rgba(124,92,255,0.15))'">
-            <div class="photo-overlay"></div>
-            <div class="photo-ai-tag"><i class="fas fa-circle" style="color:var(--cyan);font-size:0.4rem"></i> AI Engineer</div>
-          </div>
-
-          <!-- Info Footer (30% of card) -->
-          <div class="profile-card-info">
-            <div class="card-status-bar">
-              <div class="status-pill">
-                <span class="status-dot-green"></span> Open to Work
-              </div>
-              <div class="card-id">ID · KS-2024</div>
-            </div>
-            <div class="card-name">Komala Supriya</div>
-            <div class="card-role-tag">B.Tech CSE · AI & Data Science · SIET Puttur</div>
-            <div class="card-divider"></div>
-            <div class="card-chips">
-              <span class="card-chip chip-cyan">Java</span>
-              <span class="card-chip chip-purple">Spring Boot</span>
-              <span class="card-chip chip-mint">AI/ML</span>
-              <span class="card-chip chip-cyan">React</span>
-              <span class="card-chip chip-purple">IoT</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
+  <!-- Meditative Aura Audio Widget -->
+  <div class="audio-widget" id="audio-widget">
+    <button class="audio-icon-btn" id="audio-toggle-btn" aria-label="Play meditative temple aura">
+      <i class="fa-solid fa-om" id="audio-icon"></i>
+    </button>
+    <div class="audio-text">Temple Aura</div>
+    <div class="audio-wave">
+      <div class="audio-bar"></div>
+      <div class="audio-bar"></div>
+      <div class="audio-bar"></div>
+      <div class="audio-bar"></div>
     </div>
   </div>
-</section>
 
-<!-- ======================== ABOUT ======================== -->
-<section id="about">
-  <div class="container">
-    <div class="section-label reveal up">About Me</div>
-    <h2 class="section-title reveal up delay-1"><span class="grad">Who I Am</span></h2>
-    <p class="section-desc reveal up delay-2">Passionate engineer at the intersection of intelligence and software.</p>
+  <!-- WhatsApp Chat Button -->
+  <a href="https://wa.me/919999999999?text=Namaste!%20I%20am%20interested%20in%20booking%20a%20pilgrimage%20tour%20with%20Rushi%20Travels." 
+     class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
 
-    <div class="about-grid">
-      <div class="glass-card about-card reveal left">
-        <p class="about-text">
-          I'm a passionate Computer Science Engineering graduate specializing in AI & Data Science and Java Full Stack Development. I love solving complex problems with clean, scalable code and intelligent systems.
-        </p>
-        <p class="about-text">
-          My journey spans building IoT-powered disaster prediction systems, crafting responsive UIs, and developing REST API backends with Spring Boot. I constantly learn, adapt, and push the boundaries of what's possible with technology.
-        </p>
-        <div class="about-highlights">
-          <div class="highlight-item"><i class="fas fa-graduation-cap"></i> B.Tech CSE Graduate</div>
-          <div class="highlight-item"><i class="fas fa-brain"></i> AI / Data Science</div>
-          <div class="highlight-item"><i class="fab fa-java"></i> Java Full Stack</div>
-          <div class="highlight-item"><i class="fas fa-microchip"></i> IoT Systems</div>
-          <div class="highlight-item"><i class="fas fa-database"></i> MySQL · Firebase</div>
-          <div class="highlight-item"><i class="fab fa-react"></i> React · Frontend</div>
+  <!-- Success Enquiry Modal -->
+  <div class="modal-overlay" id="success-modal">
+    <div class="modal-card">
+      <div class="modal-icon">
+        <i class="fa-solid fa-check"></i>
+      </div>
+      <h3 class="modal-title">Namaste</h3>
+      <p class="modal-text" id="modal-response-message">
+        Your sacred pilgrimage inquiry has been successfully submitted. Our spiritual journey planner will call you shortly.
+      </p>
+      <button class="gold-glow-btn" id="close-modal-btn">OM SHANTI</button>
+    </div>
+  </div>
+
+  <!-- --------------------------------------------------
+       HEADER & NAVIGATION
+       -------------------------------------------------- -->
+  <header id="main-header">
+    <div class="container nav-flex">
+      <!-- Custom SVG Golden Logo -->
+      <div class="logo-container" onclick="window.scrollTo(0,0)">
+        <svg width="42" height="42" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Circular Frame -->
+          <circle cx="50" cy="50" r="45" stroke="url(#goldGradient)" stroke-width="2" stroke-dasharray="6 3"/>
+          <path d="M50 15 C45 35, 30 45, 10 50 C30 55, 45 65, 50 85 C55 65, 70 55, 90 50 C70 45, 55 35, 50 15 Z" fill="url(#goldGradient)" opacity="0.15"/>
+          <!-- Sun Rays -->
+          <circle cx="50" cy="50" r="16" fill="url(#saffronGradient)" opacity="0.35"/>
+          <!-- Trishul / Temple Arch -->
+          <path d="M50 25 V75 M38 38 C38 56, 62 56, 62 38 M44 31 C47 21, 53 21, 56 31" stroke="url(#goldGradient)" stroke-width="3" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#FFE066" />
+              <stop offset="50%" stop-color="#F5B041" />
+              <stop offset="100%" stop-color="#D35400" />
+            </linearGradient>
+            <linearGradient id="saffronGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#FF5733" />
+              <stop offset="100%" stop-color="#C70039" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="logo-text">
+          <span class="brand-name">RUSHI</span>
+          <span class="brand-sub">TRAVELS</span>
         </div>
       </div>
 
-      <div>
-        <div class="glass-card edu-card reveal right">
-          <h3 style="font-size:1rem;font-weight:700;margin-bottom:22px;color:var(--text)">
-            <i class="fas fa-graduation-cap" style="color:var(--cyan);margin-right:8px"></i>Education
-          </h3>
-          <div class="edu-item">
-            <div class="edu-icon"><i class="fas fa-university" style="color:#fff"></i></div>
-            <div>
-              <div class="edu-degree">B.Tech — Computer Science Engineering</div>
-              <div class="edu-inst">Siddarth Institute of Engineering & Technology, Puttur</div>
-              <div class="edu-meta">2022 – 2026 &nbsp;·&nbsp; CGPA: 7.8</div>
+      <!-- Nav Items -->
+      <ul class="nav-links" id="menu-links">
+        <li class="nav-link active"><a href="#hero">Home</a></li>
+        <li class="nav-link"><a href="#packages">Pilgrimages</a></li>
+        <li class="nav-link"><a href="#fleet">Our Fleet</a></li>
+        <li class="nav-link"><a href="#why-us">Why Choose Us</a></li>
+        <li class="nav-link"><a href="#contact">Enquire</a></li>
+      </ul>
+
+      <!-- CTA Button -->
+      <a href="#contact" class="gold-glow-btn" style="padding: 10px 22px; font-size: 0.75rem;">
+        <i class="fa-solid fa-phone"></i> Contact Us
+      </a>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Toggle Menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- --------------------------------------------------
+       HERO SECTION WITH BACKGROUND SLIDESHOW & SMOKE
+       -------------------------------------------------- -->
+  <section id="hero">
+    <!-- Slideshow Backgrounds -->
+    <div class="hero-slideshow">
+      <div class="hero-slide active" style="background-image: url('images/tirumula.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/arunachalam.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/goldenTemple.jpg');"></div>
+      <div class="hero-slide" style="background-image: url('images/rameshvaram.jpg');"></div>
+    </div>
+
+    <!-- Gradient shading filter -->
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <span class="hero-badge">
+        <i class="fa-solid fa-om"></i> Certified Pilgrimage Experts
+      </span>
+      <h1 class="hero-title">
+        Sacred Gateways to the <br><span>Divine Realms</span>
+      </h1>
+      <p class="hero-subtitle">
+        Embark on custom, comfort-driven pilgrimage packages to India’s most revered temples with hassle-free VIP Darshan, satvik meals, and dedicated transport.
+      </p>
+
+      <!-- Search Console -->
+      <form class="search-console" id="hero-search-form" onsubmit="event.preventDefault(); scrollToBooking();">
+        <div class="search-group">
+          <label><i class="fa-solid fa-gopuram"></i> Shrine</label>
+          <select id="search-shrine">
+            <option value="" disabled selected>Select Pilgrimage</option>
+            <option value="tirumala">Tirumala VIP Special</option>
+            <option value="southern">Southern Temple Corridor</option>
+            <option value="heritage">Sacred Heritage Tour</option>
+            <option value="panchalingeshwara">Panchalingeshwara Stream</option>
+          </select>
+        </div>
+
+        <div class="search-group">
+          <label><i class="fa-regular fa-calendar"></i> Date</label>
+          <input type="date" id="search-date" min="2026-07-18">
+        </div>
+
+        <div class="search-group">
+          <label><i class="fa-solid fa-car-side"></i> Vehicle Class</label>
+          <select id="search-vehicle">
+            <option value="" disabled selected>Select Car Class</option>
+            <option value="innova">Innova Crysta (Premium)</option>
+            <option value="ertiga">Maruti Ertiga (Family)</option>
+            <option value="urbania">Force Urbania (Group)</option>
+            <option value="dzire">Maruti Dzire (Standard)</option>
+          </select>
+        </div>
+
+        <button type="submit" class="gold-glow-btn">
+          Search Now <i class="fa-solid fa-arrow-right-long"></i>
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- --------------------------------------------------
+       TEMPLE PACKAGES SECTION
+       -------------------------------------------------- -->
+  <section id="packages" class="section-padding">
+    <div class="container">
+      <div class="section-title-wrap">
+        <h2 class="section-title">Sanctified Packages</h2>
+        <p class="section-subtitle">
+          Handcrafted spiritual journeys designed for absolute peace of mind, physical comfort, and divine connectivity.
+        </p>
+      </div>
+
+      <div class="packages-grid">
+        <!-- Package Card 1 -->
+        <div class="package-card">
+          <div class="package-img-wrap">
+            <img src="images/tirumula.jpg" alt="Tirumala Temple Tour" class="package-img" onerror="this.src='https://images.unsplash.com/photo-1608958416754-04df86b4ee8e?auto=format&fit=crop&w=600&q=80'">
+            <div class="package-img-overlay"></div>
+            <span class="package-badge">VIP SPECIAL</span>
+            <div class="package-rating">
+              <i class="fa-solid fa-star"></i> 5.0 <span>(482)</span>
             </div>
           </div>
-          <div class="edu-item">
-            <div class="edu-icon"><i class="fas fa-code" style="color:#fff"></i></div>
-            <div>
-              <div class="edu-degree">Full Stack Java Developer Trainee</div>
-              <div class="edu-inst">TAP Academy</div>
-              <div class="edu-meta">Feb 2026 – Jul 2026</div>
+          <div class="package-content">
+            <div class="package-duration">
+              <i class="fa-regular fa-clock"></i> 3 Days / 2 Nights
+            </div>
+            <h3 class="package-title">Tirumala VIP Darshan & Srisailam Tour</h3>
+            <p class="package-description">
+              Ascend the sacred Seven Hills of Tirupati with pre-booked VIP Quick Darshan. Next, travel to the spiritual heights of Srisailam Jyotirlinga.
+            </p>
+            <ul class="package-features">
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> VIP Darshan Assistance</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Premium 3-Star AC Stays</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Dedicated AC SUV Carriage</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Traditional Laddu Prasadam</li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-price-box">
+                <span class="price-label">Starting Price</span>
+                <span class="price-amt">₹12,999</span>
+              </div>
+              <button class="package-btn" onclick="selectPackage('tirumala', 'Tirumala VIP Darshan & Srisailam Tour')">Enquire</button>
             </div>
           </div>
         </div>
-        <div class="glass-card objective-card reveal right delay-2">
-          <h3 style="font-size:0.97rem;font-weight:700;margin-bottom:14px;color:var(--text)">
-            <i class="fas fa-bullseye" style="color:var(--cyan);margin-right:8px"></i>Career Objective
-          </h3>
-          <p class="objective-text">
-            To leverage expertise in Java Full Stack Development and AI/Data Science to build intelligent, scalable software. I aim to contribute meaningfully to a forward-thinking organization where I can grow as an engineer and innovate at the intersection of AI and software.
+
+        <!-- Package Card 2 -->
+        <div class="package-card">
+          <div class="package-img-wrap">
+            <img src="images/rameshvaram.jpg" alt="Rameshwaram Corridor" class="package-img" onerror="this.src='https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=600&q=80'">
+            <div class="package-img-overlay"></div>
+            <span class="package-badge">HERITAGE</span>
+            <div class="package-rating">
+              <i class="fa-solid fa-star"></i> 4.9 <span>(315)</span>
+            </div>
+          </div>
+          <div class="package-content">
+            <div class="package-duration">
+              <i class="fa-regular fa-clock"></i> 5 Days / 4 Nights
+            </div>
+            <h3 class="package-title">Southern Temple Corridor Tour</h3>
+            <p class="package-description">
+              Cover the sacred trilogy: Madurai Meenakshi, the shoreline purification rituals of Rameshwaram, and the mystical Arunachalam mountain.
+            </p>
+            <ul class="package-features">
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Agni Theertham Holy Bath Help</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Giri Pradakshina Support</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Satvik pure veg food routes</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Expert Local Tour Guide</li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-price-box">
+                <span class="price-label">Starting Price</span>
+                <span class="price-amt">₹18,499</span>
+              </div>
+              <button class="package-btn" onclick="selectPackage('southern', 'Southern Temple Corridor Tour')">Enquire</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package Card 3 -->
+        <div class="package-card">
+          <div class="package-img-wrap">
+            <img src="images/goldenTemple.jpg" alt="Golden Temple" class="package-img" onerror="this.src='https://images.unsplash.com/photo-1588096344356-9b6574f85633?auto=format&fit=crop&w=600&q=80'">
+            <div class="package-img-overlay"></div>
+            <span class="package-badge">POPULAR</span>
+            <div class="package-rating">
+              <i class="fa-solid fa-star"></i> 4.9 <span>(278)</span>
+            </div>
+          </div>
+          <div class="package-content">
+            <div class="package-duration">
+              <i class="fa-regular fa-clock"></i> 4 Days / 3 Nights
+            </div>
+            <h3 class="package-title">Golden Temple Amritsar Sacred Tour</h3>
+            <p class="package-description">
+              Dwell in the pure vibrations of Sri Harmandir Sahib. Participate in holy Langar, and explore historical monuments in full luxury.
+            </p>
+            <ul class="package-features">
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Sacred Langar Access Guides</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Heritage Walk and Museum Passes</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Five-star luxury stays</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Airport AC pickup & drops</li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-price-box">
+                <span class="price-label">Starting Price</span>
+                <span class="price-amt">₹15,999</span>
+              </div>
+              <button class="package-btn" onclick="selectPackage('heritage', 'Golden Temple Amritsar Sacred Tour')">Enquire</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Package Card 4 -->
+        <div class="package-card">
+          <div class="package-img-wrap">
+            <img src="images/panchilingeswara.jpg" alt="Panchalingeshwara Nature" class="package-img" onerror="this.src='https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=600&q=80'">
+            <div class="package-img-overlay"></div>
+            <span class="package-badge">NATURE & SPIRIT</span>
+            <div class="package-rating">
+              <i class="fa-solid fa-star"></i> 4.8 <span>(194)</span>
+            </div>
+          </div>
+          <div class="package-content">
+            <div class="package-duration">
+              <i class="fa-regular fa-clock"></i> 3 Days / 2 Nights
+            </div>
+            <h3 class="package-title">Panchalingeshwara Stream Sanctuary</h3>
+            <p class="package-description">
+              Recharge in the lap of nature at Devagiri Hills, touching the natural mountain springs flowing continuously over five ancient Shiva Lingas.
+            </p>
+            <ul class="package-features">
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Hill Nature Trek Coordination</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Natural Stream Bathing Guides</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Ayurvedic Sattvic Diet Plan</li>
+              <li class="package-feature-item"><i class="fa-solid fa-circle-check"></i> Eco-friendly Forest Cottages</li>
+            </ul>
+            <div class="package-footer">
+              <div class="package-price-box">
+                <span class="price-label">Starting Price</span>
+                <span class="price-amt">₹9,999</span>
+              </div>
+              <button class="package-btn" onclick="selectPackage('panchalingeshwara', 'Panchalingeshwara Stream Sanctuary')">Enquire</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --------------------------------------------------
+       COMFORT FLEET SECTION
+       -------------------------------------------------- -->
+  <section id="fleet" class="section-padding" style="background: rgba(18, 12, 20, 0.5);">
+    <div class="container">
+      <div class="section-title-wrap">
+        <h2 class="section-title">Pilgrimage Carriage Fleet</h2>
+        <p class="section-subtitle">
+          Highly sanitized, comfortable, and well-maintained air-conditioned vehicles driven by professional, respectful chauffeurs.
+        </p>
+      </div>
+
+      <div class="fleet-grid">
+        <!-- Fleet Item 1 -->
+        <div class="fleet-card">
+          <div class="fleet-img-wrap">
+            <img src="images/inovaCrysta.jpg" alt="Innova Crysta SUV" class="fleet-img" onerror="this.src='https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=80'">
+            <span class="fleet-class">Premium SUV</span>
+          </div>
+          <div class="fleet-content">
+            <h3 class="fleet-title">Toyota Innova Crysta</h3>
+            <div class="fleet-specs">
+              <div class="spec-item"><i class="fa-solid fa-users"></i> 6+1 Seats</div>
+              <div class="spec-item"><i class="fa-solid fa-wind"></i> Dual Zone AC</div>
+              <div class="spec-item"><i class="fa-solid fa-suitcase"></i> Large Trunk</div>
+              <div class="spec-item"><i class="fa-solid fa-chair"></i> Captain Seats</div>
+            </div>
+            <p class="fleet-desc">
+              Unmatched comfort for elderly pilgrims and families. Features premium suspension and noise isolation for long-distance shrines.
+            </p>
+            <div class="fleet-footer">
+              <div class="fleet-rate">₹16 <span>/ km onwards</span></div>
+              <button class="fleet-btn" onclick="selectVehicle('innova')">Choose Car</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fleet Item 2 -->
+        <div class="fleet-card">
+          <div class="fleet-img-wrap">
+            <img src="images/ertiga.jpg" alt="Maruti Suzuki Ertiga" class="fleet-img" onerror="this.src='https://images.unsplash.com/photo-1619767886558-efdc259cde1a?auto=format&fit=crop&w=600&q=80'">
+            <span class="fleet-class">Comfort SUV</span>
+          </div>
+          <div class="fleet-content">
+            <h3 class="fleet-title">Maruti Suzuki Ertiga</h3>
+            <div class="fleet-specs">
+              <div class="spec-item"><i class="fa-solid fa-users"></i> 6+1 Seats</div>
+              <div class="spec-item"><i class="fa-solid fa-wind"></i> Double AC</div>
+              <div class="spec-item"><i class="fa-solid fa-suitcase"></i> Medium Trunk</div>
+              <div class="spec-item"><i class="fa-solid fa-gas-pump"></i> Eco-hybrid</div>
+            </div>
+            <p class="fleet-desc">
+              Perfect economic option for family groups of 4-6. Delivers excellent AC cooling and ergonomic adjustable seating.
+            </p>
+            <div class="fleet-footer">
+              <div class="fleet-rate">₹13 <span>/ km onwards</span></div>
+              <button class="fleet-btn" onclick="selectVehicle('ertiga')">Choose Car</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fleet Item 3 -->
+        <div class="fleet-card">
+          <div class="fleet-img-wrap">
+            <img src="images/urbania.jpeg" alt="Force Urbania Luxury Cruiser" class="fleet-img" onerror="this.src='https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&w=600&q=80'">
+            <span class="fleet-class">Executive Coach</span>
+          </div>
+          <div class="fleet-content">
+            <h3 class="fleet-title">Force Urbania (Luxury)</h3>
+            <div class="fleet-specs">
+              <div class="spec-item"><i class="fa-solid fa-users"></i> 12/17 Seats</div>
+              <div class="spec-item"><i class="fa-solid fa-wind"></i> Climate Control</div>
+              <div class="spec-item"><i class="fa-solid fa-suitcase"></i> Roof Carrier</div>
+              <div class="spec-item"><i class="fa-solid fa-lightbulb"></i> Ambient Lights</div>
+            </div>
+            <p class="fleet-desc">
+              High-end traveler for large bhajan mandalis or joint families. Pushback seats, individual charging ports, and overhead vents.
+            </p>
+            <div class="fleet-footer">
+              <div class="fleet-rate">₹24 <span>/ km onwards</span></div>
+              <button class="fleet-btn" onclick="selectVehicle('urbania')">Choose Coach</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fleet Item 4 -->
+        <div class="fleet-card">
+          <div class="fleet-img-wrap">
+            <img src="images/dzire.jpg" alt="Maruti Suzuki Dzire" class="fleet-img" onerror="this.src='https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=600&q=80'">
+            <span class="fleet-class">Standard Sedan</span>
+          </div>
+          <div class="fleet-content">
+            <h3 class="fleet-title">Maruti Suzuki Dzire</h3>
+            <div class="fleet-specs">
+              <div class="spec-item"><i class="fa-solid fa-users"></i> 4+1 Seats</div>
+              <div class="spec-item"><i class="fa-solid fa-wind"></i> Cabin AC</div>
+              <div class="spec-item"><i class="fa-solid fa-suitcase"></i> 378L Boot</div>
+              <div class="spec-item"><i class="fa-solid fa-music"></i> Audio System</div>
+            </div>
+            <p class="fleet-desc">
+              Affordable, smooth, and cozy sedan tailored for solo pilgrims, couples, or senior-citizen duos travelling compact.
+            </p>
+            <div class="fleet-footer">
+              <div class="fleet-rate">₹11 <span>/ km onwards</span></div>
+              <button class="fleet-btn" onclick="selectVehicle('dzire')">Choose Car</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --------------------------------------------------
+       WHY CHOOSE US (DIVINE ATMOSPHERE & BENEFITS)
+       -------------------------------------------------- -->
+  <section id="why-us" class="section-padding">
+    <div class="container">
+      <div class="section-title-wrap">
+        <h2 class="section-title">Sacred Experience Differentiators</h2>
+        <p class="section-subtitle">
+          We go beyond regular travel agencies to offer a devotional backdrop that values your spiritual peace of mind.
+        </p>
+      </div>
+
+      <div class="experience-grid">
+        <!-- Benefit 1 -->
+        <div class="experience-card">
+          <div class="experience-icon-box">
+            <i class="fa-solid fa-gopuram"></i>
+          </div>
+          <h3 class="experience-card-title">VIP Darshan Coordination</h3>
+          <p class="experience-card-desc">
+            We handle official portal bookings and coordinate directly with local guides to bypass exhausting queues wherever possible.
+          </p>
+        </div>
+
+        <!-- Benefit 2 -->
+        <div class="experience-card">
+          <div class="experience-icon-box">
+            <i class="fa-solid fa-utensils"></i>
+          </div>
+          <h3 class="experience-card-title">Pure Satvik Dining</h3>
+          <p class="experience-card-desc">
+            Carefully curated dining stops that serve hygienic, authentic, and strictly pure vegetarian food without onion/garlic on request.
+          </p>
+        </div>
+
+        <!-- Benefit 3 -->
+        <div class="experience-card">
+          <div class="experience-icon-box">
+            <i class="fa-solid fa-user-shield"></i>
+          </div>
+          <h3 class="experience-card-title">Devout Chauffeurs</h3>
+          <p class="experience-card-desc">
+            Respectful, alcohol-free, and non-smoking drivers trained in mountain safety, fluent in temple history, and local guidelines.
+          </p>
+        </div>
+
+        <!-- Benefit 4 -->
+        <div class="experience-card">
+          <div class="experience-icon-box">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <h3 class="experience-card-title">Elder & Infant Care halts</h3>
+          <p class="experience-card-desc">
+            Flexible schedule options to halt for rests, medicines, wheelchair assistance, and feeding breaks. Your health and comfort is priority.
           </p>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ======================== SKILLS ======================== -->
-<section id="skills">
-  <div class="container">
-    <div class="section-label reveal up">Technical Skills</div>
-    <h2 class="section-title reveal up delay-1"><span class="grad">My Tech Stack</span></h2>
-    <p class="section-desc reveal up delay-2">Technologies I work with — from AI/ML to full stack web development.</p>
-    <div class="skills-grid">
-      <div class="skill-card reveal up delay-1" style="--level:90%"><div class="skill-icon-wrap"><i class="fab fa-java" style="color:#f89820"></i></div><div class="skill-name">Java</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-      <div class="skill-card reveal up delay-2" style="--level:80%"><div class="skill-icon-wrap"><i class="fas fa-database" style="color:#00D4FF"></i></div><div class="skill-name">SQL / MySQL</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-      <div class="skill-card reveal up delay-3" style="--level:85%"><div class="skill-icon-wrap"><i class="fab fa-html5" style="color:#e34f26"></i></div><div class="skill-name">HTML5</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-      <div class="skill-card reveal up delay-1" style="--level:82%"><div class="skill-icon-wrap"><i class="fab fa-css3-alt" style="color:#264de4"></i></div><div class="skill-name">CSS3</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-      <div class="skill-card reveal up delay-2" style="--level:78%"><div class="skill-icon-wrap"><i class="fab fa-js" style="color:#f7df1e"></i></div><div class="skill-name">JavaScript</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-      <div class="skill-card reveal up delay-3" style="--level:72%"><div class="skill-icon-wrap"><i class="fab fa-react" style="color:#61dafb"></i></div><div class="skill-name">React.js</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-      <div class="skill-card reveal up delay-1" style="--level:75%"><div class="skill-icon-wrap"><i class="fas fa-leaf" style="color:#6db33f"></i></div><div class="skill-name">Spring Boot</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-      <div class="skill-card reveal up delay-2" style="--level:80%"><div class="skill-icon-wrap"><i class="fab fa-python" style="color:#3572A5"></i></div><div class="skill-name">Python</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-      <div class="skill-card reveal up delay-3" style="--level:75%"><div class="skill-icon-wrap"><i class="fas fa-brain" style="color:#7FFFD4"></i></div><div class="skill-name">AI & Data Science</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-      <div class="skill-card reveal up delay-1" style="--level:70%"><div class="skill-icon-wrap"><i class="fas fa-microchip" style="color:#7C5CFF"></i></div><div class="skill-name">IoT / Arduino</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-      <div class="skill-card reveal up delay-2" style="--level:72%"><div class="skill-icon-wrap"><i class="fab fa-git-alt" style="color:#f05032"></i></div><div class="skill-name">Git & GitHub</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-      <div class="skill-card reveal up delay-3" style="--level:68%"><div class="skill-icon-wrap"><i class="fas fa-fire" style="color:#FFCA28"></i></div><div class="skill-name">Firebase</div><div class="skill-level"><div class="skill-level-fill"></div></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ======================== PROJECTS ======================== -->
-<section id="projects">
-  <div class="container">
-    <div class="section-label reveal up">Featured Work</div>
-    <h2 class="section-title reveal up delay-1"><span class="grad">Projects</span></h2>
-    <p class="section-desc reveal up delay-2">Real-world systems built with modern technologies and a passion for intelligent solutions.</p>
-    <div class="projects-grid">
-      <div class="project-card reveal up delay-1" data-tilt>
-        <div class="project-shine"></div>
-        <div class="project-chip chip-ai"><i class="fas fa-brain"></i> AI + IoT</div>
-        <h3 class="project-title">Real-Time Disaster Alert & Prediction System</h3>
-        <span class="project-stack">Python · Scikit-learn · Arduino · Flask · Firebase · React</span>
-        <ul class="project-points">
-          <li>Developed a real-time disaster monitoring system integrating IoT sensors and data analytics for environmental tracking</li>
-          <li>Collected and processed live sensor streams — temperature, humidity, water levels — via embedded systems</li>
-          <li>Trained ML models to predict disaster conditions with measurably improved accuracy</li>
-          <li>Built a responsive React dashboard for real-time data visualization and automated alert management</li>
-        </ul>
-      </div>
-      <div class="project-card reveal up delay-2" data-tilt>
-        <div class="project-shine"></div>
-        <div class="project-chip chip-web"><i class="fas fa-globe"></i> Frontend</div>
-        <h3 class="project-title">Personal Interactive AI Portfolio</h3>
-        <span class="project-stack">HTML5 · CSS3 · JavaScript · Glassmorphism · Canvas Particles</span>
-        <ul class="project-points">
-          <li>Designed and built a modern Aurora Glass AI themed portfolio with space-inspired particle backgrounds</li>
-          <li>Implemented 3D tilt cards, mouse-follow glow, frosted glass effects, and cyan neon accents</li>
-          <li>Created fully responsive, scroll-reveal-animated layout with semantic HTML5 and CSS custom properties</li>
-          <li>Integrated animated scanning profile card with professional AI engineer branding</li>
-        </ul>
-      </div>
-      <div class="project-card reveal up delay-3" data-tilt>
-        <div class="project-shine"></div>
-        <div class="project-chip chip-web"><i class="fas fa-shopping-cart"></i> E-Commerce</div>
-        <h3 class="project-title">FreshSupermarket — Premium E-Commerce</h3>
-        <span class="project-stack">React · Vite · Tailwind CSS v4 · Lucide Icons · Recharts</span>
-        <ul class="project-points">
-          <li>Built a modern React 19 storefront with secure client-side user sessions and dynamic search filters</li>
-          <li>Implemented an interactive shopping cart with real-time price calculations and a promo code discount system</li>
-          <li>Created a comprehensive Admin Dashboard featuring sales charts, catalog management, and user role delegation</li>
-          <li>Configured client-side persistence using localStorage for seamless data recovery across sessions</li>
-        </ul>
-        <a href="https://srymarket.netlify.app" target="_blank" class="btn btn-ghost" style="margin-top:18px; padding:8px 18px; font-size:0.75rem; border-radius:8px;">
-          <i class="fas fa-external-link-alt"></i> Live Site
-        </a>
-      </div>
-      <div class="project-card reveal up delay-4" data-tilt>
-        <div class="project-shine"></div>
-        <div class="project-chip chip-iot"><i class="fas fa-plane"></i> Travel</div>
-        <h3 class="project-title">Vamsi Travel Agency — Tour Portal</h3>
-        <span class="project-stack">HTML5 · CSS3 · JavaScript · Bootstrap · FontAwesome</span>
-        <ul class="project-points">
-          <li>Designed a responsive destination portal with smooth scrolling navigation and modern UI styling</li>
-          <li>Developed dynamic destination cards featuring search filters and tour package catalogs</li>
-          <li>Integrated animated customer testimonials and fully functional flight reservation forms</li>
-          <li>Aligned layout across mobile and desktop displays using CSS layout utilities</li>
-        </ul>
-        <a href="https://vamsitrave.netlify.app" target="_blank" class="btn btn-ghost" style="margin-top:18px; padding:8px 18px; font-size:0.75rem; border-radius:8px;">
-          <i class="fas fa-external-link-alt"></i> Live Site
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ======================== CERTIFICATIONS ======================== -->
-<section id="certifications">
-  <div class="container">
-    <div class="section-label reveal up">Achievements</div>
-    <h2 class="section-title reveal up delay-1"><span class="grad">Certifications</span></h2>
-    <p class="section-desc reveal up delay-2">Continuous learning through recognized programs and platforms.</p>
-    <div class="cert-timeline">
-      <div class="cert-item reveal left delay-1"><div class="cert-card"><div class="cert-name">Full Stack Java Development</div><div class="cert-org">TAP Academy</div><div class="cert-year">2026</div><span class="cert-badge">Completed</span></div></div>
-      <div class="cert-item reveal left delay-2"><div class="cert-card"><div class="cert-name">Python & Data Science Fundamentals</div><div class="cert-org">NPTEL / Coursera</div><div class="cert-year">2024</div><span class="cert-badge">Certified</span></div></div>
-      <div class="cert-item reveal left delay-3"><div class="cert-card"><div class="cert-name">Web Development with JavaScript & React</div><div class="cert-org">Udemy</div><div class="cert-year">2024</div><span class="cert-badge">Certified</span></div></div>
-      <div class="cert-item reveal left delay-4"><div class="cert-card"><div class="cert-name">Database Management with SQL</div><div class="cert-org">Coursera / MySQL Official</div><div class="cert-year">2023</div><span class="cert-badge">Certified</span></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ======================== CONTACT ======================== -->
-<section id="contact">
-  <div class="container">
-    <div class="section-label reveal up">Get In Touch</div>
-    <h2 class="section-title reveal up delay-1"><span class="grad">Contact Me</span></h2>
-    <p class="section-desc reveal up delay-2">I'm currently open to new opportunities. Let's connect and create something great!</p>
-    <div class="contact-grid">
-      <div class="glass-card contact-form-card reveal left">
-        <form onsubmit="handleSubmit(event)">
-          <div class="form-row">
-            <div class="form-group"><label class="form-label">First Name</label><input class="form-input" type="text" placeholder="Your first name" required /></div>
-            <div class="form-group"><label class="form-label">Last Name</label><input class="form-input" type="text" placeholder="Your last name" /></div>
+  <!-- --------------------------------------------------
+       BOOKING & CONTACT FORM SECTION
+       -------------------------------------------------- -->
+  <section id="contact" class="section-padding" style="background: rgba(5,4,6,0.3);">
+    <div class="container">
+      <div class="contact-container">
+        
+        <!-- Info Panel (Left) -->
+        <div class="contact-info-panel">
+          <div class="info-header">
+            <h3>Initiate Your Sacred Tour</h3>
+            <p>"The spiritual path is calling. Let us carry you in safety."</p>
           </div>
-          <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" placeholder="you@example.com" required /></div>
-          <div class="form-group"><label class="form-label">Subject</label><input class="form-input" type="text" placeholder="Job Opportunity / Collaboration" /></div>
-          <div class="form-group"><label class="form-label">Message</label><textarea class="form-textarea" placeholder="Hi Supriya, I'd love to connect about..."></textarea></div>
-          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
-            <i class="fas fa-paper-plane"></i> Send Message
-          </button>
-        </form>
+
+          <ul class="info-details-list">
+            <li class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-text">
+                <h4>Talk to Pilgrim Guide</h4>
+                <p>+91 99999 88888</p>
+              </div>
+            </li>
+            <li class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="info-text">
+                <h4>Official Mail</h4>
+                <p>enquiry@rushitravels.com</p>
+              </div>
+            </li>
+            <li class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="info-text">
+                <h4>Sacred Office</h4>
+                <p>Havan Bhavan Marg, Opp. Shiva Temple, India</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contact-socials">
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <!-- Booking Form (Right) -->
+        <div class="booking-form-panel">
+          <h3 class="form-title">Pilgrimage Registration</h3>
+          <form id="pilgrimage-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-grid">
+              
+              <div class="form-group">
+                <label for="form-name">Devotee Name</label>
+                <input type="text" id="form-name" required placeholder="Enter full name">
+              </div>
+
+              <div class="form-group">
+                <label for="form-phone">Contact Number</label>
+                <input type="tel" id="form-phone" required placeholder="10-digit mobile number" pattern="[0-9]{10}">
+              </div>
+
+              <div class="form-group">
+                <label for="form-package">Select Package</label>
+                <select id="form-package" required>
+                  <option value="" disabled selected>Select Shrine Tour</option>
+                  <option value="tirumula">Tirumala VIP Darshan & Srisailam Tour</option>
+                  <option value="southern">Southern Temple Corridor Tour</option>
+                  <option value="heritage">Golden Temple Amritsar Sacred Tour</option>
+                  <option value="panchalingeshwara">Panchalingeshwara Stream Sanctuary</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="form-date">Journey Start Date</label>
+                <input type="date" id="form-date" required min="2026-07-18">
+              </div>
+
+              <div class="form-group">
+                <label for="form-vehicle">Preferred Vehicle</label>
+                <select id="form-vehicle" required>
+                  <option value="" disabled selected>Select Carriage</option>
+                  <option value="innova">Toyota Innova Crysta (6 Seater)</option>
+                  <option value="ertiga">Maruti Suzuki Ertiga (6 Seater)</option>
+                  <option value="urbania">Force Urbania Coach (17 Seater)</option>
+                  <option value="dzire">Maruti Suzuki Dzire (4 Seater)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="form-pilgrims">Number of Devotees</label>
+                <input type="number" id="form-pilgrims" min="1" max="100" required placeholder="e.g. 4">
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="form-notes">Special Requests / Health Concerns</label>
+                <textarea id="form-notes" rows="3" placeholder="Enter details like senior citizen assistance, wheelchair needs, satvik meal details etc."></textarea>
+              </div>
+
+            </div>
+
+            <button type="submit" class="gold-glow-btn">
+              Request Sanctified Quote <i class="fa-solid fa-om"></i>
+            </button>
+          </form>
+        </div>
+
       </div>
-      <div class="reveal right delay-2">
-        <div class="glass-card contact-info-card">
-          <h3 style="font-size:1rem;font-weight:700;margin-bottom:22px;color:var(--text)">
-            <i class="fas fa-address-card" style="color:var(--cyan);margin-right:8px"></i>Contact Details
-          </h3>
-          <a href="mailto:supriyakomala57@gmail.com" class="contact-link-item">
-            <div class="contact-link-icon"><i class="fas fa-envelope"></i></div>
-            <div><div class="contact-link-label">Email</div><div class="contact-link-value">supriyakomala57@gmail.com</div></div>
-          </a>
-          <a href="tel:+919676484536" class="contact-link-item">
-            <div class="contact-link-icon"><i class="fas fa-phone-alt"></i></div>
-            <div><div class="contact-link-label">Phone</div><div class="contact-link-value">+91 9676484536</div></div>
-          </a>
-          <a href="https://www.linkedin.com/in/komala-supriya" target="_blank" class="contact-link-item">
-            <div class="contact-link-icon" style="background:linear-gradient(135deg,#0077b5,#00a0dc)"><i class="fab fa-linkedin-in"></i></div>
-            <div><div class="contact-link-label">LinkedIn</div><div class="contact-link-value">komala-supriya</div></div>
-          </a>
-          <a href="https://github.com/Supriya57-komla" target="_blank" class="contact-link-item">
-            <div class="contact-link-icon" style="background:linear-gradient(135deg,#24292e,#484f58)"><i class="fab fa-github"></i></div>
-            <div><div class="contact-link-label">GitHub</div><div class="contact-link-value">Supriya57-komla</div></div>
-          </a>
-          <a href="https://komala-supriya.lovable.app" target="_blank" class="contact-link-item">
-            <div class="contact-link-icon" style="background:linear-gradient(135deg,var(--primary),var(--cyan))"><i class="fas fa-external-link-alt"></i></div>
-            <div><div class="contact-link-label">Live Portfolio</div><div class="contact-link-value">komala-supriya.lovable.app</div></div>
-          </a>
+    </div>
+  </section>
+
+  <!-- --------------------------------------------------
+       FOOTER
+       -------------------------------------------------- -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-brand">
+          <h4>RUSHI TRAVELS</h4>
+          <p>
+            An authentic spiritual tour curator guiding hundreds of devotees across the holy trails of ancient India. We focus on comfort, safety, and respect for tradition.
+          </p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="Subscribe to Spiritual Quotes" aria-label="Subscribe email">
+            <button type="button">Subscribe</button>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Quick Travel Links</h5>
+          <ul class="footer-links">
+            <li><a href="#hero">Divine Home</a></li>
+            <li><a href="#packages">Sanctified Packages</a></li>
+            <li><a href="#fleet">Carriage Fleet</a></li>
+            <li><a href="#why-us">Why Choose Us</a></li>
+            <li><a href="#contact">Enquiry Desk</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Holy Pilgrimages</h5>
+          <ul class="footer-links">
+            <li><a href="#packages">Tirumala Darshan</a></li>
+            <li><a href="#packages">Rameshwaram Snanam</a></li>
+            <li><a href="#packages">Golden Temple Langar</a></li>
+            <li><a href="#packages">Panchalingeshwara Stream</a></li>
+            <li><a href="#packages">Arunachalam Giri Valam</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Devotional Safety</h5>
+          <p style="font-size: 0.85rem; color: var(--text-muted); font-weight: 300; line-height: 1.6;">
+            We operate fully certified tours conforming to standard Temple Devasthanam Boards rules. VIP tickets are booked officially on request using devotees' original identity proofs.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Rushi Travels. Built for Sanctified Journeys. All rights reserved.</p>
+        <div class="footer-policy">
+          <a href="#">Privacy policy</a>
+          <a href="#">Terms & Conditions</a>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </footer>
 
-</div><!-- /page -->
+  <!-- --------------------------------------------------
+       JAVASCRIPT FOR ATMOSPHERE, SLIDESHOW & INTERACTION
+       -------------------------------------------------- -->
+  <script>
+    // --------------------------------------------------
+    // NAVIGATION SCROLL STYLING
+    // --------------------------------------------------
+    window.addEventListener('scroll', () => {
+      const header = document.getElementById('main-header');
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+      
+      // Update Active Navigation Item based on sections in viewport
+      const sections = ['hero', 'packages', 'fleet', 'why-us', 'contact'];
+      const scrollPosition = window.scrollY + 200;
 
-<!-- ======================== FOOTER ======================== -->
-<footer>
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <div class="footer-brand-name">Komala Supriya</div>
-      <div class="footer-brand-desc">AI & Data Science Graduate · Java Full Stack Developer · IoT Engineer<br>Building intelligent solutions that make a real-world impact.</div>
-    </div>
-    <div class="footer-col">
-      <div class="footer-col-title">Contact</div>
-      <a href="mailto:supriyakomala57@gmail.com"><i class="fas fa-envelope"></i>Email</a>
-      <a href="tel:+919676484536"><i class="fas fa-phone-alt"></i>Phone</a>
-      <a href="https://komala-supriya.lovable.app" target="_blank"><i class="fas fa-globe"></i>Live Portfolio</a>
-    </div>
-    <div class="footer-col">
-      <div class="footer-col-title">Social</div>
-      <a href="https://www.linkedin.com/in/komala-supriya" target="_blank"><i class="fab fa-linkedin"></i>LinkedIn</a>
-      <a href="https://github.com/Supriya57-komla" target="_blank"><i class="fab fa-github"></i>GitHub</a>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>&copy; 2024 <span class="grad-text">Komala Supriya</span>. All rights reserved.</span>
-    <span>Built with <span class="grad-text">Aurora Glass AI</span> · HTML · CSS · JavaScript</span>
-  </div>
-</footer>
-
-<!-- ======================== JAVASCRIPT ======================== -->
-<script>
-/* ---- CUSTOM CURSOR ---- */
-const cursor = document.getElementById('cursor');
-const ring   = document.getElementById('cursor-ring');
-const glow   = document.getElementById('mouse-glow');
-let mx=window.innerWidth/2, my=window.innerHeight/2;
-let rx=mx, ry=my;
-
-document.addEventListener('mousemove', e => {
-  mx = e.clientX; my = e.clientY;
-  cursor.style.left = mx+'px'; cursor.style.top = my+'px';
-  glow.style.left   = mx+'px'; glow.style.top  = my+'px';
-});
-
-(function animRing(){
-  rx += (mx-rx)*0.1; ry += (my-ry)*0.1;
-  ring.style.left = rx+'px'; ring.style.top = ry+'px';
-  requestAnimationFrame(animRing);
-})();
-
-document.querySelectorAll('a,button,.skill-card,.project-card,.cert-card,.profile-3d-card,.contact-link-item').forEach(el => {
-  el.addEventListener('mouseenter', () => {
-    cursor.style.transform = 'translate(-50%,-50%) scale(2.5)';
-    ring.style.width  = '55px'; ring.style.height = '55px';
-    ring.style.borderColor = 'rgba(0,212,255,0.6)';
-  });
-  el.addEventListener('mouseleave', () => {
-    cursor.style.transform = 'translate(-50%,-50%) scale(1)';
-    ring.style.width  = '36px'; ring.style.height = '36px';
-    ring.style.borderColor = 'rgba(0,212,255,0.45)';
-  });
-});
-
-/* ---- AURORA + SPACE PARTICLE BACKGROUND ---- */
-(function(){
-  const canvas = document.getElementById('aurora-canvas');
-  const ctx    = canvas.getContext('2d');
-  let W, H;
-
-  function resize(){ W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
-  resize(); window.addEventListener('resize', resize);
-
-  /* Aurora blobs */
-  const blobs = [
-    { x:200,  y:200,  r:280, vx:0.18, vy:0.12, col:'rgba(0,212,255,',   a:0.055 },
-    { x:900,  y:150,  r:320, vx:-0.14,vy:0.15,  col:'rgba(124,92,255,',  a:0.04  },
-    { x:600,  y:700,  r:250, vx:0.12, vy:-0.18, col:'rgba(127,255,212,', a:0.03  },
-    { x:1200, y:500,  r:290, vx:-0.1, vy:0.13,  col:'rgba(0,180,255,',   a:0.04  },
-    { x:100,  y:600,  r:200, vx:0.2,  vy:-0.1,  col:'rgba(80,60,255,',   a:0.035 },
-  ];
-
-  /* Stars */
-  const stars = Array.from({length:120}, () => ({
-    x: Math.random()*1600, y: Math.random()*1000,
-    r: Math.random()*1.4+0.2,
-    vx:(Math.random()-0.5)*0.12, vy:(Math.random()-0.5)*0.1,
-    a: Math.random()*0.5+0.1,
-    twinkle: Math.random()*Math.PI*2
-  }));
-
-  let t = 0;
-  function draw(){
-    ctx.clearRect(0,0,W,H);
-    t += 0.008;
-
-    /* Aurora */
-    blobs.forEach(b => {
-      b.x += b.vx; b.y += b.vy;
-      if(b.x < -b.r) b.x = W+b.r;
-      if(b.x > W+b.r) b.x = -b.r;
-      if(b.y < -b.r) b.y = H+b.r;
-      if(b.y > H+b.r) b.y = -b.r;
-      const g = ctx.createRadialGradient(b.x, b.y, 0, b.x, b.y, b.r);
-      g.addColorStop(0, b.col + b.a + ')');
-      g.addColorStop(1, b.col + '0)');
-      ctx.fillStyle = g;
-      ctx.beginPath(); ctx.arc(b.x, b.y, b.r, 0, Math.PI*2); ctx.fill();
-    });
-
-    /* Stars with twinkle */
-    stars.forEach(s => {
-      s.x += s.vx; s.y += s.vy; s.twinkle += 0.03;
-      if(s.x<0) s.x=W; if(s.x>W) s.x=0;
-      if(s.y<0) s.y=H; if(s.y>H) s.y=0;
-      const alpha = s.a * (0.6 + 0.4 * Math.sin(s.twinkle));
-      ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI*2);
-      ctx.fillStyle = `rgba(180,210,255,${alpha})`; ctx.fill();
-    });
-
-    /* Subtle star connections */
-    for(let i=0; i<stars.length; i++){
-      for(let j=i+1; j<stars.length; j++){
-        const dx=stars[i].x-stars[j].x, dy=stars[i].y-stars[j].y;
-        const d=Math.sqrt(dx*dx+dy*dy);
-        if(d<110){
-          ctx.beginPath();
-          ctx.strokeStyle = `rgba(0,180,255,${0.03*(1-d/110)})`;
-          ctx.lineWidth=0.5;
-          ctx.moveTo(stars[i].x,stars[i].y);
-          ctx.lineTo(stars[j].x,stars[j].y);
-          ctx.stroke();
+      sections.forEach(secId => {
+        const element = document.getElementById(secId);
+        if (element) {
+          const top = element.offsetTop;
+          const height = element.offsetHeight;
+          if (scrollPosition >= top && scrollPosition < top + height) {
+            document.querySelectorAll('.nav-links li').forEach(li => li.classList.remove('active'));
+            const matchedLink = Array.from(document.querySelectorAll('.nav-links li')).find(li => 
+              li.querySelector('a').getAttribute('href') === `#${secId}`
+            );
+            if (matchedLink) matchedLink.classList.add('active');
+          }
         }
+      });
+    });
+
+    // Mobile Navigation Toggle
+    const mobileToggle = document.getElementById('mobile-toggle');
+    const menuLinks = document.getElementById('menu-links');
+    
+    mobileToggle.addEventListener('click', () => {
+      if (menuLinks.style.display === 'flex') {
+        menuLinks.style.display = 'none';
+      } else {
+        menuLinks.style.display = 'flex';
+        menuLinks.style.flexDirection = 'column';
+        menuLinks.style.position = 'absolute';
+        menuLinks.style.top = '100%';
+        menuLinks.style.left = '0';
+        menuLinks.style.width = '100%';
+        menuLinks.style.background = 'rgba(18, 12, 20, 0.95)';
+        menuLinks.style.borderBottom = '1px solid var(--border-glass)';
+        menuLinks.style.padding = '20px';
+        menuLinks.style.gap = '15px';
+      }
+    });
+
+    document.querySelectorAll('.nav-link a').forEach(link => {
+      link.addEventListener('click', () => {
+        if (window.innerWidth <= 768) {
+          menuLinks.style.display = 'none';
+        }
+      });
+    });
+
+    // --------------------------------------------------
+    // HERO SLIDESHOW MANAGER
+    // --------------------------------------------------
+    const slides = document.querySelectorAll('.hero-slide');
+    let currentSlide = 0;
+    
+    function nextSlide() {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }
+    
+    setInterval(nextSlide, 5000); // Shift every 5 seconds
+
+    // Scroll to booking form
+    function scrollToBooking() {
+      const contactSection = document.getElementById('contact');
+      if (contactSection) {
+        contactSection.scrollIntoView({ behavior: 'smooth' });
       }
     }
-    requestAnimationFrame(draw);
-  }
-  draw();
-})();
 
-/* ---- NAVBAR SCROLL ---- */
-(function(){
-  const nav = document.getElementById('navbar');
-  window.addEventListener('scroll', () => {
-    nav.classList.toggle('scrolled', window.scrollY > 60);
-  });
-})();
+    // Pre-select options from Hero search
+    document.getElementById('hero-search-form').addEventListener('submit', () => {
+      const shrineVal = document.getElementById('search-shrine').value;
+      const dateVal = document.getElementById('search-date').value;
+      const vehicleVal = document.getElementById('search-vehicle').value;
 
-/* ---- MOBILE NAV ---- */
-(function(){
-  const toggle = document.getElementById('navToggle');
-  const links  = document.getElementById('navLinks');
-  let open = false;
+      if (shrineVal) document.getElementById('form-package').value = shrineVal;
+      if (dateVal) document.getElementById('form-date').value = dateVal;
+      if (vehicleVal) document.getElementById('form-vehicle').value = vehicleVal;
+    });
 
-  const style = document.createElement('style');
-  style.textContent = `
-    @media(max-width:1000px){
-      #navLinks{
-        position:fixed; top:0; left:0; width:100%; height:100vh;
-        background:rgba(8,13,26,0.97); backdrop-filter:blur(24px);
-        flex-direction:column; justify-content:center; align-items:center;
-        gap:28px; opacity:0; pointer-events:none;
-        transition:opacity 0.35s ease; z-index:499;
+    // --------------------------------------------------
+    // DYNAMIC CARD SELECTORS
+    // --------------------------------------------------
+    function selectPackage(pkgId, pkgName) {
+      const packageSelect = document.getElementById('form-package');
+      packageSelect.value = pkgId;
+      
+      const formSection = document.getElementById('contact');
+      formSection.scrollIntoView({ behavior: 'smooth' });
+
+      // Highlight the form package input
+      packageSelect.style.borderColor = 'var(--gold-primary)';
+      setTimeout(() => packageSelect.style.borderColor = 'rgba(255, 255, 255, 0.1)', 1500);
+    }
+
+    function selectVehicle(carId) {
+      const vehicleSelect = document.getElementById('form-vehicle');
+      vehicleSelect.value = carId;
+
+      const formSection = document.getElementById('contact');
+      formSection.scrollIntoView({ behavior: 'smooth' });
+
+      // Highlight form vehicle input
+      vehicleSelect.style.borderColor = 'var(--gold-primary)';
+      setTimeout(() => vehicleSelect.style.borderColor = 'rgba(255, 255, 255, 0.1)', 1500);
+    }
+
+    // --------------------------------------------------
+    // BOOKING FORM SUBMISSION & SUCCESS MODAL
+    // --------------------------------------------------
+    const modal = document.getElementById('success-modal');
+    const modalMsg = document.getElementById('modal-response-message');
+    const closeModalBtn = document.getElementById('close-modal-btn');
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      
+      const name = document.getElementById('form-name').value;
+      const phone = document.getElementById('form-phone').value;
+      const pkg = document.getElementById('form-package').options[document.getElementById('form-package').selectedIndex].text;
+      const date = document.getElementById('form-date').value;
+
+      // Create a nice spiritual confirmation text
+      modalMsg.innerHTML = `
+        <strong>Pranam ${name},</strong><br><br>
+        Your pilgrimage request for the <strong>${pkg}</strong> on <strong>${date}</strong> has been registered.<br><br>
+        A dedicated spiritual tour coordinator from Rushi Travels will contact you on <strong>+91 ${phone}</strong> within 30 minutes to review VIP Darshan slots and configure your custom vehicle itinerary.
+      `;
+
+      // Show modal
+      modal.classList.add('active');
+
+      // Clear form
+      document.getElementById('pilgrimage-form').reset();
+    }
+
+    closeModalBtn.addEventListener('click', () => {
+      modal.classList.remove('active');
+    });
+
+    // Close modal by clicking overlay
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) {
+        modal.classList.remove('active');
       }
-      #navLinks.open{ opacity:1; pointer-events:all; display:flex; }
-      #navLinks a{ font-size:1.3rem; padding:14px 28px; }
-    }`;
-  document.head.appendChild(style);
+    });
 
-  toggle.addEventListener('click', () => {
-    open = !open;
-    links.classList.toggle('open', open);
-    toggle.innerHTML = open ? '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
-  });
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    open = false; links.classList.remove('open');
-    toggle.innerHTML = '<i class="fas fa-bars"></i>';
-  }));
-})();
 
-/* ---- SCROLL REVEAL ---- */
-(function(){
-  const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
-  }, { threshold:0.08, rootMargin:'0px 0px -30px 0px' });
-  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
-})();
+    // --------------------------------------------------
+    // DYNAMIC ATMOSPHERE ENGINE (SMOKE, SPARKS & LEAVES)
+    // --------------------------------------------------
+    const canvas = document.getElementById('atmosphere-canvas');
+    const ctx = canvas.getContext('2d');
 
-/* ---- SKILL LEVEL BARS ---- */
-(function(){
-  const obs = new IntersectionObserver(entries => {
-    entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('in-view'); });
-  }, { threshold:0.3 });
-  document.querySelectorAll('.skill-card').forEach(el => obs.observe(el));
-})();
+    let particles = [];
+    let items = []; // Leaves & petals
 
-/* ---- 3D TILT — Profile Card ---- */
-(function(){
-  const card = document.getElementById('profileCard');
-  if(!card) return;
-  card.addEventListener('mousemove', e => {
-    const rect = card.getBoundingClientRect();
-    const x = e.clientX - rect.left, y = e.clientY - rect.top;
-    const cx = rect.width/2, cy = rect.height/2;
-    const rotX = (y - cy)/cy * 14;
-    const rotY = (cx - x)/cx * 14;
-    card.style.transform = `perspective(900px) rotateX(${rotX}deg) rotateY(${rotY}deg) scale(1.02)`;
-    card.style.boxShadow = `0 0 0 1px rgba(124,92,255,0.1), 0 28px 80px rgba(0,0,0,0.65), 0 0 50px rgba(0,212,255,0.15), ${-rotY*0.8}px ${rotX*0.5}px 30px rgba(0,212,255,0.06), inset 0 1px 0 rgba(0,212,255,0.25)`;
-  });
-  card.addEventListener('mouseleave', () => {
-    card.style.transform = 'perspective(900px) rotateX(0) rotateY(0) scale(1)';
-    card.style.boxShadow = '';
-  });
-})();
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
 
-/* ---- 3D TILT — Project Cards ---- */
-document.querySelectorAll('[data-tilt]').forEach(card => {
-  card.addEventListener('mousemove', e => {
-    const rect = card.getBoundingClientRect();
-    const x = e.clientX - rect.left, y = e.clientY - rect.top;
-    const cx = rect.width/2, cy = rect.height/2;
-    const rx = (y - cy)/cy * 8, ry = (cx - x)/cx * 8;
-    card.style.transform = `perspective(700px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-6px)`;
-  });
-  card.addEventListener('mouseleave', () => { card.style.transform = ''; });
-});
+    // Particle classes
+    class SmokeParticle {
+      constructor() {
+        this.reset();
+        this.y = Math.random() * canvas.height; // Spread initially
+      }
 
-/* ---- FORM SUBMIT ---- */
-function handleSubmit(e){
-  e.preventDefault();
-  const btn = e.target.querySelector('button[type=submit]');
-  const orig = btn.innerHTML;
-  btn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
-  btn.style.background = 'linear-gradient(135deg,#10b981,#059669)';
-  btn.style.boxShadow  = '0 4px 20px rgba(16,185,129,0.4)';
-  setTimeout(() => { btn.innerHTML = orig; btn.style.background = ''; btn.style.boxShadow = ''; e.target.reset(); }, 3500);
-}
-</script>
+      reset() {
+        this.x = Math.random() * canvas.width;
+        this.y = canvas.height + Math.random() * 100;
+        this.size = Math.random() * 80 + 60; // Big puffy smoke
+        this.speedX = Math.random() * 0.4 - 0.2;
+        this.speedY = -(Math.random() * 0.5 + 0.3); // Drifts up
+        this.opacity = Math.random() * 0.08 + 0.02; // Very faint
+        this.growth = 0.02;
+        this.life = 0;
+        this.maxLife = Math.random() * 500 + 400;
+      }
 
+      update() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+        this.size += this.growth;
+        this.life++;
+
+        // Fade in first, then fade out at end of life
+        if (this.life < 100) {
+          this.opacity = (this.life / 100) * 0.08;
+        } else if (this.life > this.maxLife - 100) {
+          this.opacity = ((this.maxLife - this.life) / 100) * 0.08;
+        }
+
+        if (this.y < -this.size || this.life >= this.maxLife) {
+          this.reset();
+        }
+      }
+
+      draw() {
+        ctx.beginPath();
+        let grad = ctx.createRadialGradient(this.x, this.y, 0, this.x, this.y, this.size);
+        // Orange/Saffron/Grey smoke tint
+        grad.addColorStop(0, `rgba(255, 140, 0, ${this.opacity * 0.7})`);
+        grad.addColorStop(0.3, `rgba(20, 10, 15, ${this.opacity * 0.4})`);
+        grad.addColorStop(1, 'rgba(0, 0, 0, 0)');
+        
+        ctx.fillStyle = grad;
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    class SparkParticle {
+      constructor() {
+        this.reset();
+        this.y = Math.random() * canvas.height; // Distribute initially
+      }
+
+      reset() {
+        this.x = Math.random() * canvas.width;
+        this.y = canvas.height + 10;
+        this.size = Math.random() * 2 + 1;
+        this.speedX = Math.random() * 0.8 - 0.4;
+        this.speedY = -(Math.random() * 1.5 + 0.8);
+        this.brightness = Math.random() * 0.5 + 0.5;
+        this.alpha = Math.random() * 0.6 + 0.2;
+        this.flickerSpeed = Math.random() * 0.02 + 0.01;
+      }
+
+      update() {
+        this.x += this.speedX + Math.sin(this.y / 20) * 0.2; // slight sway
+        this.y += this.speedY;
+        
+        // Flicker opacity
+        this.alpha += this.flickerSpeed;
+        if (this.alpha > 0.95 || this.alpha < 0.1) {
+          this.flickerSpeed = -this.flickerSpeed;
+        }
+
+        if (this.y < -10) {
+          this.reset();
+        }
+      }
+
+      draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 215, 0, ${this.alpha})`;
+        ctx.shadowColor = '#FF8C00';
+        ctx.shadowBlur = 8;
+        ctx.fill();
+        ctx.shadowBlur = 0; // reset shadow
+      }
+    }
+
+    class DevotionalLeaf {
+      constructor() {
+        this.reset();
+        this.y = Math.random() * canvas.height;
+      }
+
+      reset() {
+        this.x = Math.random() * canvas.width;
+        this.y = -30;
+        this.size = Math.random() * 12 + 8;
+        this.speedX = Math.random() * 0.6 + 0.2;
+        this.speedY = Math.random() * 0.8 + 0.5; // Drifts down
+        this.type = Math.random() > 0.55 ? 'leaf' : 'petal'; // Bilva leaf or Marigold Petal
+        this.angle = Math.random() * Math.PI * 2;
+        this.spinSpeed = Math.random() * 0.02 - 0.01;
+        this.color = this.type === 'leaf' ? '#2E7D32' : '#FFA000'; // Forest Green or Marigold Orange
+      }
+
+      update() {
+        this.x += this.speedX + Math.sin(this.angle) * 0.3;
+        this.y += this.speedY;
+        this.angle += this.spinSpeed;
+
+        if (this.y > canvas.height + 30) {
+          this.reset();
+        }
+      }
+
+      draw() {
+        ctx.save();
+        ctx.translate(this.x, this.y);
+        ctx.rotate(this.angle);
+        ctx.fillStyle = this.color;
+        
+        if (this.type === 'leaf') {
+          // 3-lobed Bilva leaf style approximation or simple leaf shape
+          ctx.beginPath();
+          ctx.ellipse(0, 0, this.size, this.size/2, 0, 0, Math.PI * 2);
+          ctx.fill();
+          
+          // Draw leaf tip
+          ctx.beginPath();
+          ctx.moveTo(this.size, 0);
+          ctx.lineTo(this.size + 4, 0);
+          ctx.strokeStyle = '#1B5E20';
+          ctx.stroke();
+        } else {
+          // Marigold petal shape (rounded fan)
+          ctx.beginPath();
+          ctx.moveTo(0, 0);
+          ctx.quadraticCurveTo(-this.size/2, -this.size, 0, -this.size * 1.2);
+          ctx.quadraticCurveTo(this.size/2, -this.size, 0, 0);
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+    }
+
+    // Initialize particles
+    function initAtmosphere() {
+      // 12 large smoke particles
+      for (let i = 0; i < 15; i++) {
+        particles.push(new SmokeParticle());
+      }
+      // 60 golden sparks
+      for (let i = 0; i < 50; i++) {
+        particles.push(new SparkParticle());
+      }
+      // 20 drifting leaves/petals (Natural effect)
+      for (let i = 0; i < 20; i++) {
+        items.push(new DevotionalLeaf());
+      }
+    }
+
+    function animateAtmosphere() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      
+      // Update and draw smoke and sparks
+      particles.forEach(p => {
+        p.update();
+        p.draw();
+      });
+
+      // Update and draw leaves and petals
+      items.forEach(item => {
+        item.update();
+        item.draw();
+      });
+
+      requestAnimationFrame(animateAtmosphere);
+    }
+
+    initAtmosphere();
+    animateAtmosphere();
+
+
+    // --------------------------------------------------
+    // WEB AUDIO API - MEDITATIVE CHANT / FLUTE HUM GENERATOR
+    // --------------------------------------------------
+    let audioCtx = null;
+    let droneOscillator1 = null;
+    let droneOscillator2 = null;
+    let gainNode = null;
+    let isPlayingAudio = false;
+
+    const audioWidget = document.getElementById('audio-widget');
+    const audioToggleBtn = document.getElementById('audio-toggle-btn');
+    const audioIcon = document.getElementById('audio-icon');
+
+    // Soft synthesis of a tanpura/flute ambient background drone
+    function startSacredDrone() {
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+
+        // Base frequency corresponding to C# scale (Sa-Pa tone)
+        const baseFreq = 138.59; // C#3
+        const fifthFreq = baseFreq * 1.5; // G#3 (207.89 Hz)
+
+        // Drone Oscillator 1 (Root Tone)
+        droneOscillator1 = audioCtx.createOscillator();
+        droneOscillator1.type = 'sine';
+        droneOscillator1.frequency.setValueAtTime(baseFreq, audioCtx.currentTime);
+
+        // Drone Oscillator 2 (Fifth Tone)
+        droneOscillator2 = audioCtx.createOscillator();
+        droneOscillator2.type = 'triangle';
+        droneOscillator2.frequency.setValueAtTime(fifthFreq, audioCtx.currentTime);
+
+        // Create lowpass filter for deep warmth
+        const filter = audioCtx.createBiquadFilter();
+        filter.type = 'lowpass';
+        filter.frequency.setValueAtTime(300, audioCtx.currentTime); // Cut high frequencies
+
+        // LFO (Low-Frequency Oscillator) to modulate the filter frequency for a breathing effect
+        const lfo = audioCtx.createOscillator();
+        const lfoGain = audioCtx.createGain();
+        lfo.frequency.setValueAtTime(0.1, audioCtx.currentTime); // 10 seconds per cycle
+        lfoGain.gain.setValueAtTime(100, audioCtx.currentTime); // swing between 200Hz and 400Hz
+
+        lfo.connect(lfoGain);
+        lfoGain.connect(filter.frequency);
+
+        // Volume Envelope
+        gainNode = audioCtx.createGain();
+        gainNode.gain.setValueAtTime(0, audioCtx.currentTime);
+        // Ramp up volume slowly over 2 seconds to avoid clicks
+        gainNode.gain.linearRampToValueAtTime(0.04, audioCtx.currentTime + 2); 
+
+        // Connections
+        droneOscillator1.connect(filter);
+        droneOscillator2.connect(filter);
+        filter.connect(gainNode);
+        gainNode.connect(audioCtx.destination);
+
+        // Start oscillators
+        droneOscillator1.start();
+        droneOscillator2.start();
+        lfo.start();
+
+        isPlayingAudio = true;
+        audioWidget.classList.add('playing');
+        audioToggleBtn.classList.add('playing');
+        audioIcon.className = 'fa-solid fa-volume-high';
+
+      } catch (err) {
+        console.warn('Web Audio API not supported or blocked by browser', err);
+      }
+    }
+
+    function stopSacredDrone() {
+      if (gainNode && audioCtx) {
+        // Ramp down volume slowly over 1 second
+        gainNode.gain.linearRampToValueAtTime(0, audioCtx.currentTime + 1);
+        setTimeout(() => {
+          if (droneOscillator1) droneOscillator1.stop();
+          if (droneOscillator2) droneOscillator2.stop();
+          isPlayingAudio = false;
+          audioWidget.classList.remove('playing');
+          audioToggleBtn.classList.remove('playing');
+          audioIcon.className = 'fa-solid fa-om';
+        }, 1100);
+      }
+    }
+
+    audioToggleBtn.addEventListener('click', () => {
+      // Resume audio context if suspended by browser security policy
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+
+      if (isPlayingAudio) {
+        stopSacredDrone();
+      } else {
+        startSacredDrone();
+      }
+    });
+
+  </script>
 </body>
 </html>
